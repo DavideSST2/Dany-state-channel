@@ -1,0 +1,15 @@
+sweep,paramLabel,protocol,numParticipants,viewSize,numRounds,disputeKind,disputeCount,disputeRound,error,totalGasUsed,txCount,gas_submitView,gas_finalize,gas_openDispute,gas_openDisputeWithProof,gas_prove,gas_resolve
+numrounds,1,OFDS,4,5,1,,0,0,,1548566,5,1399746,148820,0,0,0,0
+numrounds,1,Dany,4,5,1,,0,0,,160864,1,0,0,0,0,160864,0
+numrounds,2,OFDS,4,5,2,,0,0,,3101751,10,2799588,302163,0,0,0,0
+numrounds,2,Dany,4,5,2,,0,0,,160852,1,0,0,0,0,160852,0
+numrounds,3,OFDS,4,5,3,,0,0,,4654888,15,4199382,455506,0,0,0,0
+numrounds,3,Dany,4,5,3,,0,0,,160852,1,0,0,0,0,160852,0
+numrounds,5,OFDS,4,5,5,,0,0,,7761210,25,6999018,762192,0,0,0,0
+numrounds,5,Dany,4,5,5,,0,0,,160852,1,0,0,0,0,160852,0
+numrounds,8,OFDS,4,5,8,,0,0,,12420669,40,11198448,1222221,0,0,0,0
+numrounds,8,Dany,4,5,8,,0,0,,160864,1,0,0,0,0,160864,0
+numrounds,12,OFDS,4,5,12,,0,0,,18633409,60,16797816,1835593,0,0,0,0
+numrounds,12,Dany,4,5,12,,0,0,,160852,1,0,0,0,0,160852,0
+numrounds,20,OFDS,4,5,20,,0,0,,31058937,100,27996600,3062337,0,0,0,0
+numrounds,20,Dany,4,5,20,,0,0,,160876,1,0,0,0,0,160876,0

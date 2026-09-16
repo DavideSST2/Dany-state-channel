@@ -1,0 +1,801 @@
+round,series,protocol,cumulativeGas,gasThisRound
+1,OFDS,OFDS,2958483,2958483
+2,OFDS,OFDS,5921609,2963126
+3,OFDS,OFDS,8884675,2963066
+4,OFDS,OFDS,11847801,2963126
+5,OFDS,OFDS,14810927,2963126
+6,OFDS,OFDS,17774053,2963126
+7,OFDS,OFDS,20737179,2963126
+8,OFDS,OFDS,23700305,2963126
+9,OFDS,OFDS,26663551,2963246
+10,OFDS,OFDS,29626857,2963306
+11,OFDS,OFDS,32590043,2963186
+12,OFDS,OFDS,35553169,2963126
+13,OFDS,OFDS,38516295,2963126
+14,OFDS,OFDS,41479541,2963246
+15,OFDS,OFDS,44442667,2963126
+16,OFDS,OFDS,47405913,2963246
+17,OFDS,OFDS,50369159,2963246
+18,OFDS,OFDS,53332285,2963126
+19,OFDS,OFDS,56295351,2963066
+20,OFDS,OFDS,59258537,2963186
+21,OFDS,OFDS,62221423,2962886
+22,OFDS,OFDS,65184429,2963006
+23,OFDS,OFDS,68147495,2963066
+24,OFDS,OFDS,71110501,2963006
+25,OFDS,OFDS,74073687,2963186
+26,OFDS,OFDS,77036633,2962946
+27,OFDS,OFDS,79999759,2963126
+28,OFDS,OFDS,82963005,2963246
+29,OFDS,OFDS,85926011,2963006
+30,OFDS,OFDS,88889017,2963006
+31,OFDS,OFDS,91852143,2963126
+32,OFDS,OFDS,94815389,2963246
+33,OFDS,OFDS,97778515,2963126
+34,OFDS,OFDS,100741641,2963126
+35,OFDS,OFDS,103704887,2963246
+36,OFDS,OFDS,106668073,2963186
+37,OFDS,OFDS,109631259,2963186
+38,OFDS,OFDS,112594385,2963126
+39,OFDS,OFDS,115557511,2963126
+40,OFDS,OFDS,118520697,2963186
+41,OFDS,OFDS,121483643,2962946
+42,OFDS,OFDS,124446709,2963066
+43,OFDS,OFDS,127409835,2963126
+44,OFDS,OFDS,130372841,2963006
+45,OFDS,OFDS,133336027,2963186
+46,OFDS,OFDS,136299273,2963246
+47,OFDS,OFDS,139262579,2963306
+48,OFDS,OFDS,142225825,2963246
+49,OFDS,OFDS,145189071,2963246
+50,OFDS,OFDS,148152317,2963246
+51,OFDS,OFDS,151115623,2963306
+52,OFDS,OFDS,154078809,2963186
+53,OFDS,OFDS,157042055,2963246
+54,OFDS,OFDS,160005241,2963186
+55,OFDS,OFDS,162968427,2963186
+56,OFDS,OFDS,165931673,2963246
+57,OFDS,OFDS,168894799,2963126
+58,OFDS,OFDS,171857925,2963126
+59,OFDS,OFDS,174820811,2962886
+60,OFDS,OFDS,177783997,2963186
+61,OFDS,OFDS,180747123,2963126
+62,OFDS,OFDS,183710069,2962946
+63,OFDS,OFDS,186673315,2963246
+64,OFDS,OFDS,189636621,2963306
+65,OFDS,OFDS,192599567,2962946
+66,OFDS,OFDS,195562693,2963126
+67,OFDS,OFDS,198525819,2963126
+68,OFDS,OFDS,201488705,2962886
+69,OFDS,OFDS,204451891,2963186
+70,OFDS,OFDS,207414897,2963006
+71,OFDS,OFDS,210378023,2963126
+72,OFDS,OFDS,213341269,2963246
+73,OFDS,OFDS,216304455,2963186
+74,OFDS,OFDS,219267701,2963246
+75,OFDS,OFDS,222230947,2963246
+76,OFDS,OFDS,225194073,2963126
+77,OFDS,OFDS,228157199,2963126
+78,OFDS,OFDS,231120445,2963246
+79,OFDS,OFDS,234083691,2963246
+80,OFDS,OFDS,237046937,2963246
+81,OFDS,OFDS,240009943,2963006
+82,OFDS,OFDS,242973249,2963306
+83,OFDS,OFDS,245936495,2963246
+84,OFDS,OFDS,248899561,2963066
+85,OFDS,OFDS,251862507,2962946
+86,OFDS,OFDS,254825813,2963306
+87,OFDS,OFDS,257788999,2963186
+88,OFDS,OFDS,260752245,2963246
+89,OFDS,OFDS,263714891,2962646
+90,OFDS,OFDS,266678137,2963246
+91,OFDS,OFDS,269641143,2963006
+92,OFDS,OFDS,272604329,2963186
+93,OFDS,OFDS,275567635,2963306
+94,OFDS,OFDS,278530641,2963006
+95,OFDS,OFDS,281493767,2963126
+96,OFDS,OFDS,284456833,2963066
+97,OFDS,OFDS,287419959,2963126
+98,OFDS,OFDS,290383025,2963066
+99,OFDS,OFDS,293346271,2963246
+100,OFDS,OFDS,296309037,2962766
+1,Dany (no disputes),Dany,0,0
+2,Dany (no disputes),Dany,0,0
+3,Dany (no disputes),Dany,0,0
+4,Dany (no disputes),Dany,0,0
+5,Dany (no disputes),Dany,0,0
+6,Dany (no disputes),Dany,0,0
+7,Dany (no disputes),Dany,0,0
+8,Dany (no disputes),Dany,0,0
+9,Dany (no disputes),Dany,0,0
+10,Dany (no disputes),Dany,0,0
+11,Dany (no disputes),Dany,0,0
+12,Dany (no disputes),Dany,0,0
+13,Dany (no disputes),Dany,0,0
+14,Dany (no disputes),Dany,0,0
+15,Dany (no disputes),Dany,0,0
+16,Dany (no disputes),Dany,0,0
+17,Dany (no disputes),Dany,0,0
+18,Dany (no disputes),Dany,0,0
+19,Dany (no disputes),Dany,0,0
+20,Dany (no disputes),Dany,0,0
+21,Dany (no disputes),Dany,0,0
+22,Dany (no disputes),Dany,0,0
+23,Dany (no disputes),Dany,0,0
+24,Dany (no disputes),Dany,0,0
+25,Dany (no disputes),Dany,0,0
+26,Dany (no disputes),Dany,0,0
+27,Dany (no disputes),Dany,0,0
+28,Dany (no disputes),Dany,0,0
+29,Dany (no disputes),Dany,0,0
+30,Dany (no disputes),Dany,0,0
+31,Dany (no disputes),Dany,0,0
+32,Dany (no disputes),Dany,0,0
+33,Dany (no disputes),Dany,0,0
+34,Dany (no disputes),Dany,0,0
+35,Dany (no disputes),Dany,0,0
+36,Dany (no disputes),Dany,0,0
+37,Dany (no disputes),Dany,0,0
+38,Dany (no disputes),Dany,0,0
+39,Dany (no disputes),Dany,0,0
+40,Dany (no disputes),Dany,0,0
+41,Dany (no disputes),Dany,0,0
+42,Dany (no disputes),Dany,0,0
+43,Dany (no disputes),Dany,0,0
+44,Dany (no disputes),Dany,0,0
+45,Dany (no disputes),Dany,0,0
+46,Dany (no disputes),Dany,0,0
+47,Dany (no disputes),Dany,0,0
+48,Dany (no disputes),Dany,0,0
+49,Dany (no disputes),Dany,0,0
+50,Dany (no disputes),Dany,0,0
+51,Dany (no disputes),Dany,0,0
+52,Dany (no disputes),Dany,0,0
+53,Dany (no disputes),Dany,0,0
+54,Dany (no disputes),Dany,0,0
+55,Dany (no disputes),Dany,0,0
+56,Dany (no disputes),Dany,0,0
+57,Dany (no disputes),Dany,0,0
+58,Dany (no disputes),Dany,0,0
+59,Dany (no disputes),Dany,0,0
+60,Dany (no disputes),Dany,0,0
+61,Dany (no disputes),Dany,0,0
+62,Dany (no disputes),Dany,0,0
+63,Dany (no disputes),Dany,0,0
+64,Dany (no disputes),Dany,0,0
+65,Dany (no disputes),Dany,0,0
+66,Dany (no disputes),Dany,0,0
+67,Dany (no disputes),Dany,0,0
+68,Dany (no disputes),Dany,0,0
+69,Dany (no disputes),Dany,0,0
+70,Dany (no disputes),Dany,0,0
+71,Dany (no disputes),Dany,0,0
+72,Dany (no disputes),Dany,0,0
+73,Dany (no disputes),Dany,0,0
+74,Dany (no disputes),Dany,0,0
+75,Dany (no disputes),Dany,0,0
+76,Dany (no disputes),Dany,0,0
+77,Dany (no disputes),Dany,0,0
+78,Dany (no disputes),Dany,0,0
+79,Dany (no disputes),Dany,0,0
+80,Dany (no disputes),Dany,0,0
+81,Dany (no disputes),Dany,0,0
+82,Dany (no disputes),Dany,0,0
+83,Dany (no disputes),Dany,0,0
+84,Dany (no disputes),Dany,0,0
+85,Dany (no disputes),Dany,0,0
+86,Dany (no disputes),Dany,0,0
+87,Dany (no disputes),Dany,0,0
+88,Dany (no disputes),Dany,0,0
+89,Dany (no disputes),Dany,0,0
+90,Dany (no disputes),Dany,0,0
+91,Dany (no disputes),Dany,0,0
+92,Dany (no disputes),Dany,0,0
+93,Dany (no disputes),Dany,0,0
+94,Dany (no disputes),Dany,0,0
+95,Dany (no disputes),Dany,0,0
+96,Dany (no disputes),Dany,0,0
+97,Dany (no disputes),Dany,0,0
+98,Dany (no disputes),Dany,0,0
+99,Dany (no disputes),Dany,0,0
+100,Dany (no disputes),Dany,172033,172033
+1,Dany (1 crash / 100 windows),Dany,0,0
+2,Dany (1 crash / 100 windows),Dany,0,0
+3,Dany (1 crash / 100 windows),Dany,0,0
+4,Dany (1 crash / 100 windows),Dany,0,0
+5,Dany (1 crash / 100 windows),Dany,0,0
+6,Dany (1 crash / 100 windows),Dany,0,0
+7,Dany (1 crash / 100 windows),Dany,0,0
+8,Dany (1 crash / 100 windows),Dany,0,0
+9,Dany (1 crash / 100 windows),Dany,0,0
+10,Dany (1 crash / 100 windows),Dany,0,0
+11,Dany (1 crash / 100 windows),Dany,0,0
+12,Dany (1 crash / 100 windows),Dany,0,0
+13,Dany (1 crash / 100 windows),Dany,0,0
+14,Dany (1 crash / 100 windows),Dany,0,0
+15,Dany (1 crash / 100 windows),Dany,0,0
+16,Dany (1 crash / 100 windows),Dany,0,0
+17,Dany (1 crash / 100 windows),Dany,0,0
+18,Dany (1 crash / 100 windows),Dany,0,0
+19,Dany (1 crash / 100 windows),Dany,0,0
+20,Dany (1 crash / 100 windows),Dany,0,0
+21,Dany (1 crash / 100 windows),Dany,0,0
+22,Dany (1 crash / 100 windows),Dany,0,0
+23,Dany (1 crash / 100 windows),Dany,0,0
+24,Dany (1 crash / 100 windows),Dany,0,0
+25,Dany (1 crash / 100 windows),Dany,0,0
+26,Dany (1 crash / 100 windows),Dany,0,0
+27,Dany (1 crash / 100 windows),Dany,0,0
+28,Dany (1 crash / 100 windows),Dany,0,0
+29,Dany (1 crash / 100 windows),Dany,0,0
+30,Dany (1 crash / 100 windows),Dany,0,0
+31,Dany (1 crash / 100 windows),Dany,0,0
+32,Dany (1 crash / 100 windows),Dany,0,0
+33,Dany (1 crash / 100 windows),Dany,0,0
+34,Dany (1 crash / 100 windows),Dany,0,0
+35,Dany (1 crash / 100 windows),Dany,0,0
+36,Dany (1 crash / 100 windows),Dany,0,0
+37,Dany (1 crash / 100 windows),Dany,0,0
+38,Dany (1 crash / 100 windows),Dany,0,0
+39,Dany (1 crash / 100 windows),Dany,0,0
+40,Dany (1 crash / 100 windows),Dany,0,0
+41,Dany (1 crash / 100 windows),Dany,0,0
+42,Dany (1 crash / 100 windows),Dany,0,0
+43,Dany (1 crash / 100 windows),Dany,0,0
+44,Dany (1 crash / 100 windows),Dany,0,0
+45,Dany (1 crash / 100 windows),Dany,0,0
+46,Dany (1 crash / 100 windows),Dany,0,0
+47,Dany (1 crash / 100 windows),Dany,0,0
+48,Dany (1 crash / 100 windows),Dany,0,0
+49,Dany (1 crash / 100 windows),Dany,0,0
+50,Dany (1 crash / 100 windows),Dany,0,0
+51,Dany (1 crash / 100 windows),Dany,0,0
+52,Dany (1 crash / 100 windows),Dany,0,0
+53,Dany (1 crash / 100 windows),Dany,0,0
+54,Dany (1 crash / 100 windows),Dany,0,0
+55,Dany (1 crash / 100 windows),Dany,0,0
+56,Dany (1 crash / 100 windows),Dany,0,0
+57,Dany (1 crash / 100 windows),Dany,0,0
+58,Dany (1 crash / 100 windows),Dany,0,0
+59,Dany (1 crash / 100 windows),Dany,0,0
+60,Dany (1 crash / 100 windows),Dany,0,0
+61,Dany (1 crash / 100 windows),Dany,0,0
+62,Dany (1 crash / 100 windows),Dany,0,0
+63,Dany (1 crash / 100 windows),Dany,0,0
+64,Dany (1 crash / 100 windows),Dany,0,0
+65,Dany (1 crash / 100 windows),Dany,0,0
+66,Dany (1 crash / 100 windows),Dany,0,0
+67,Dany (1 crash / 100 windows),Dany,0,0
+68,Dany (1 crash / 100 windows),Dany,0,0
+69,Dany (1 crash / 100 windows),Dany,0,0
+70,Dany (1 crash / 100 windows),Dany,0,0
+71,Dany (1 crash / 100 windows),Dany,0,0
+72,Dany (1 crash / 100 windows),Dany,0,0
+73,Dany (1 crash / 100 windows),Dany,0,0
+74,Dany (1 crash / 100 windows),Dany,0,0
+75,Dany (1 crash / 100 windows),Dany,0,0
+76,Dany (1 crash / 100 windows),Dany,0,0
+77,Dany (1 crash / 100 windows),Dany,0,0
+78,Dany (1 crash / 100 windows),Dany,0,0
+79,Dany (1 crash / 100 windows),Dany,0,0
+80,Dany (1 crash / 100 windows),Dany,0,0
+81,Dany (1 crash / 100 windows),Dany,0,0
+82,Dany (1 crash / 100 windows),Dany,0,0
+83,Dany (1 crash / 100 windows),Dany,0,0
+84,Dany (1 crash / 100 windows),Dany,0,0
+85,Dany (1 crash / 100 windows),Dany,0,0
+86,Dany (1 crash / 100 windows),Dany,0,0
+87,Dany (1 crash / 100 windows),Dany,0,0
+88,Dany (1 crash / 100 windows),Dany,0,0
+89,Dany (1 crash / 100 windows),Dany,0,0
+90,Dany (1 crash / 100 windows),Dany,0,0
+91,Dany (1 crash / 100 windows),Dany,0,0
+92,Dany (1 crash / 100 windows),Dany,0,0
+93,Dany (1 crash / 100 windows),Dany,0,0
+94,Dany (1 crash / 100 windows),Dany,0,0
+95,Dany (1 crash / 100 windows),Dany,0,0
+96,Dany (1 crash / 100 windows),Dany,0,0
+97,Dany (1 crash / 100 windows),Dany,0,0
+98,Dany (1 crash / 100 windows),Dany,0,0
+99,Dany (1 crash / 100 windows),Dany,0,0
+100,Dany (1 crash / 100 windows),Dany,2991220,2991220
+1,Dany (1 crash / 50 windows),Dany,0,0
+2,Dany (1 crash / 50 windows),Dany,0,0
+3,Dany (1 crash / 50 windows),Dany,0,0
+4,Dany (1 crash / 50 windows),Dany,0,0
+5,Dany (1 crash / 50 windows),Dany,0,0
+6,Dany (1 crash / 50 windows),Dany,0,0
+7,Dany (1 crash / 50 windows),Dany,0,0
+8,Dany (1 crash / 50 windows),Dany,0,0
+9,Dany (1 crash / 50 windows),Dany,0,0
+10,Dany (1 crash / 50 windows),Dany,0,0
+11,Dany (1 crash / 50 windows),Dany,0,0
+12,Dany (1 crash / 50 windows),Dany,0,0
+13,Dany (1 crash / 50 windows),Dany,0,0
+14,Dany (1 crash / 50 windows),Dany,0,0
+15,Dany (1 crash / 50 windows),Dany,0,0
+16,Dany (1 crash / 50 windows),Dany,0,0
+17,Dany (1 crash / 50 windows),Dany,0,0
+18,Dany (1 crash / 50 windows),Dany,0,0
+19,Dany (1 crash / 50 windows),Dany,0,0
+20,Dany (1 crash / 50 windows),Dany,0,0
+21,Dany (1 crash / 50 windows),Dany,0,0
+22,Dany (1 crash / 50 windows),Dany,0,0
+23,Dany (1 crash / 50 windows),Dany,0,0
+24,Dany (1 crash / 50 windows),Dany,0,0
+25,Dany (1 crash / 50 windows),Dany,0,0
+26,Dany (1 crash / 50 windows),Dany,0,0
+27,Dany (1 crash / 50 windows),Dany,0,0
+28,Dany (1 crash / 50 windows),Dany,0,0
+29,Dany (1 crash / 50 windows),Dany,0,0
+30,Dany (1 crash / 50 windows),Dany,0,0
+31,Dany (1 crash / 50 windows),Dany,0,0
+32,Dany (1 crash / 50 windows),Dany,0,0
+33,Dany (1 crash / 50 windows),Dany,0,0
+34,Dany (1 crash / 50 windows),Dany,0,0
+35,Dany (1 crash / 50 windows),Dany,0,0
+36,Dany (1 crash / 50 windows),Dany,0,0
+37,Dany (1 crash / 50 windows),Dany,0,0
+38,Dany (1 crash / 50 windows),Dany,0,0
+39,Dany (1 crash / 50 windows),Dany,0,0
+40,Dany (1 crash / 50 windows),Dany,0,0
+41,Dany (1 crash / 50 windows),Dany,0,0
+42,Dany (1 crash / 50 windows),Dany,0,0
+43,Dany (1 crash / 50 windows),Dany,0,0
+44,Dany (1 crash / 50 windows),Dany,0,0
+45,Dany (1 crash / 50 windows),Dany,0,0
+46,Dany (1 crash / 50 windows),Dany,0,0
+47,Dany (1 crash / 50 windows),Dany,0,0
+48,Dany (1 crash / 50 windows),Dany,0,0
+49,Dany (1 crash / 50 windows),Dany,0,0
+50,Dany (1 crash / 50 windows),Dany,2990884,2990884
+51,Dany (1 crash / 50 windows),Dany,2990884,0
+52,Dany (1 crash / 50 windows),Dany,2990884,0
+53,Dany (1 crash / 50 windows),Dany,2990884,0
+54,Dany (1 crash / 50 windows),Dany,2990884,0
+55,Dany (1 crash / 50 windows),Dany,2990884,0
+56,Dany (1 crash / 50 windows),Dany,2990884,0
+57,Dany (1 crash / 50 windows),Dany,2990884,0
+58,Dany (1 crash / 50 windows),Dany,2990884,0
+59,Dany (1 crash / 50 windows),Dany,2990884,0
+60,Dany (1 crash / 50 windows),Dany,2990884,0
+61,Dany (1 crash / 50 windows),Dany,2990884,0
+62,Dany (1 crash / 50 windows),Dany,2990884,0
+63,Dany (1 crash / 50 windows),Dany,2990884,0
+64,Dany (1 crash / 50 windows),Dany,2990884,0
+65,Dany (1 crash / 50 windows),Dany,2990884,0
+66,Dany (1 crash / 50 windows),Dany,2990884,0
+67,Dany (1 crash / 50 windows),Dany,2990884,0
+68,Dany (1 crash / 50 windows),Dany,2990884,0
+69,Dany (1 crash / 50 windows),Dany,2990884,0
+70,Dany (1 crash / 50 windows),Dany,2990884,0
+71,Dany (1 crash / 50 windows),Dany,2990884,0
+72,Dany (1 crash / 50 windows),Dany,2990884,0
+73,Dany (1 crash / 50 windows),Dany,2990884,0
+74,Dany (1 crash / 50 windows),Dany,2990884,0
+75,Dany (1 crash / 50 windows),Dany,2990884,0
+76,Dany (1 crash / 50 windows),Dany,2990884,0
+77,Dany (1 crash / 50 windows),Dany,2990884,0
+78,Dany (1 crash / 50 windows),Dany,2990884,0
+79,Dany (1 crash / 50 windows),Dany,2990884,0
+80,Dany (1 crash / 50 windows),Dany,2990884,0
+81,Dany (1 crash / 50 windows),Dany,2990884,0
+82,Dany (1 crash / 50 windows),Dany,2990884,0
+83,Dany (1 crash / 50 windows),Dany,2990884,0
+84,Dany (1 crash / 50 windows),Dany,2990884,0
+85,Dany (1 crash / 50 windows),Dany,2990884,0
+86,Dany (1 crash / 50 windows),Dany,2990884,0
+87,Dany (1 crash / 50 windows),Dany,2990884,0
+88,Dany (1 crash / 50 windows),Dany,2990884,0
+89,Dany (1 crash / 50 windows),Dany,2990884,0
+90,Dany (1 crash / 50 windows),Dany,2990884,0
+91,Dany (1 crash / 50 windows),Dany,2990884,0
+92,Dany (1 crash / 50 windows),Dany,2990884,0
+93,Dany (1 crash / 50 windows),Dany,2990884,0
+94,Dany (1 crash / 50 windows),Dany,2990884,0
+95,Dany (1 crash / 50 windows),Dany,2990884,0
+96,Dany (1 crash / 50 windows),Dany,2990884,0
+97,Dany (1 crash / 50 windows),Dany,2990884,0
+98,Dany (1 crash / 50 windows),Dany,2990884,0
+99,Dany (1 crash / 50 windows),Dany,2990884,0
+100,Dany (1 crash / 50 windows),Dany,5982104,2991220
+1,Dany (1 crash / 20 windows),Dany,0,0
+2,Dany (1 crash / 20 windows),Dany,0,0
+3,Dany (1 crash / 20 windows),Dany,0,0
+4,Dany (1 crash / 20 windows),Dany,0,0
+5,Dany (1 crash / 20 windows),Dany,0,0
+6,Dany (1 crash / 20 windows),Dany,0,0
+7,Dany (1 crash / 20 windows),Dany,0,0
+8,Dany (1 crash / 20 windows),Dany,0,0
+9,Dany (1 crash / 20 windows),Dany,0,0
+10,Dany (1 crash / 20 windows),Dany,0,0
+11,Dany (1 crash / 20 windows),Dany,0,0
+12,Dany (1 crash / 20 windows),Dany,0,0
+13,Dany (1 crash / 20 windows),Dany,0,0
+14,Dany (1 crash / 20 windows),Dany,0,0
+15,Dany (1 crash / 20 windows),Dany,0,0
+16,Dany (1 crash / 20 windows),Dany,0,0
+17,Dany (1 crash / 20 windows),Dany,0,0
+18,Dany (1 crash / 20 windows),Dany,0,0
+19,Dany (1 crash / 20 windows),Dany,0,0
+20,Dany (1 crash / 20 windows),Dany,2991124,2991124
+21,Dany (1 crash / 20 windows),Dany,2991124,0
+22,Dany (1 crash / 20 windows),Dany,2991124,0
+23,Dany (1 crash / 20 windows),Dany,2991124,0
+24,Dany (1 crash / 20 windows),Dany,2991124,0
+25,Dany (1 crash / 20 windows),Dany,2991124,0
+26,Dany (1 crash / 20 windows),Dany,2991124,0
+27,Dany (1 crash / 20 windows),Dany,2991124,0
+28,Dany (1 crash / 20 windows),Dany,2991124,0
+29,Dany (1 crash / 20 windows),Dany,2991124,0
+30,Dany (1 crash / 20 windows),Dany,2991124,0
+31,Dany (1 crash / 20 windows),Dany,2991124,0
+32,Dany (1 crash / 20 windows),Dany,2991124,0
+33,Dany (1 crash / 20 windows),Dany,2991124,0
+34,Dany (1 crash / 20 windows),Dany,2991124,0
+35,Dany (1 crash / 20 windows),Dany,2991124,0
+36,Dany (1 crash / 20 windows),Dany,2991124,0
+37,Dany (1 crash / 20 windows),Dany,2991124,0
+38,Dany (1 crash / 20 windows),Dany,2991124,0
+39,Dany (1 crash / 20 windows),Dany,2991124,0
+40,Dany (1 crash / 20 windows),Dany,5981912,2990788
+41,Dany (1 crash / 20 windows),Dany,5981912,0
+42,Dany (1 crash / 20 windows),Dany,5981912,0
+43,Dany (1 crash / 20 windows),Dany,5981912,0
+44,Dany (1 crash / 20 windows),Dany,5981912,0
+45,Dany (1 crash / 20 windows),Dany,5981912,0
+46,Dany (1 crash / 20 windows),Dany,5981912,0
+47,Dany (1 crash / 20 windows),Dany,5981912,0
+48,Dany (1 crash / 20 windows),Dany,5981912,0
+49,Dany (1 crash / 20 windows),Dany,5981912,0
+50,Dany (1 crash / 20 windows),Dany,5981912,0
+51,Dany (1 crash / 20 windows),Dany,5981912,0
+52,Dany (1 crash / 20 windows),Dany,5981912,0
+53,Dany (1 crash / 20 windows),Dany,5981912,0
+54,Dany (1 crash / 20 windows),Dany,5981912,0
+55,Dany (1 crash / 20 windows),Dany,5981912,0
+56,Dany (1 crash / 20 windows),Dany,5981912,0
+57,Dany (1 crash / 20 windows),Dany,5981912,0
+58,Dany (1 crash / 20 windows),Dany,5981912,0
+59,Dany (1 crash / 20 windows),Dany,5981912,0
+60,Dany (1 crash / 20 windows),Dany,8973036,2991124
+61,Dany (1 crash / 20 windows),Dany,8973036,0
+62,Dany (1 crash / 20 windows),Dany,8973036,0
+63,Dany (1 crash / 20 windows),Dany,8973036,0
+64,Dany (1 crash / 20 windows),Dany,8973036,0
+65,Dany (1 crash / 20 windows),Dany,8973036,0
+66,Dany (1 crash / 20 windows),Dany,8973036,0
+67,Dany (1 crash / 20 windows),Dany,8973036,0
+68,Dany (1 crash / 20 windows),Dany,8973036,0
+69,Dany (1 crash / 20 windows),Dany,8973036,0
+70,Dany (1 crash / 20 windows),Dany,8973036,0
+71,Dany (1 crash / 20 windows),Dany,8973036,0
+72,Dany (1 crash / 20 windows),Dany,8973036,0
+73,Dany (1 crash / 20 windows),Dany,8973036,0
+74,Dany (1 crash / 20 windows),Dany,8973036,0
+75,Dany (1 crash / 20 windows),Dany,8973036,0
+76,Dany (1 crash / 20 windows),Dany,8973036,0
+77,Dany (1 crash / 20 windows),Dany,8973036,0
+78,Dany (1 crash / 20 windows),Dany,8973036,0
+79,Dany (1 crash / 20 windows),Dany,8973036,0
+80,Dany (1 crash / 20 windows),Dany,11964112,2991076
+81,Dany (1 crash / 20 windows),Dany,11964112,0
+82,Dany (1 crash / 20 windows),Dany,11964112,0
+83,Dany (1 crash / 20 windows),Dany,11964112,0
+84,Dany (1 crash / 20 windows),Dany,11964112,0
+85,Dany (1 crash / 20 windows),Dany,11964112,0
+86,Dany (1 crash / 20 windows),Dany,11964112,0
+87,Dany (1 crash / 20 windows),Dany,11964112,0
+88,Dany (1 crash / 20 windows),Dany,11964112,0
+89,Dany (1 crash / 20 windows),Dany,11964112,0
+90,Dany (1 crash / 20 windows),Dany,11964112,0
+91,Dany (1 crash / 20 windows),Dany,11964112,0
+92,Dany (1 crash / 20 windows),Dany,11964112,0
+93,Dany (1 crash / 20 windows),Dany,11964112,0
+94,Dany (1 crash / 20 windows),Dany,11964112,0
+95,Dany (1 crash / 20 windows),Dany,11964112,0
+96,Dany (1 crash / 20 windows),Dany,11964112,0
+97,Dany (1 crash / 20 windows),Dany,11964112,0
+98,Dany (1 crash / 20 windows),Dany,11964112,0
+99,Dany (1 crash / 20 windows),Dany,11964112,0
+100,Dany (1 crash / 20 windows),Dany,14955332,2991220
+1,Dany (1 crash / 10 windows),Dany,0,0
+2,Dany (1 crash / 10 windows),Dany,0,0
+3,Dany (1 crash / 10 windows),Dany,0,0
+4,Dany (1 crash / 10 windows),Dany,0,0
+5,Dany (1 crash / 10 windows),Dany,0,0
+6,Dany (1 crash / 10 windows),Dany,0,0
+7,Dany (1 crash / 10 windows),Dany,0,0
+8,Dany (1 crash / 10 windows),Dany,0,0
+9,Dany (1 crash / 10 windows),Dany,0,0
+10,Dany (1 crash / 10 windows),Dany,2991028,2991028
+11,Dany (1 crash / 10 windows),Dany,2991028,0
+12,Dany (1 crash / 10 windows),Dany,2991028,0
+13,Dany (1 crash / 10 windows),Dany,2991028,0
+14,Dany (1 crash / 10 windows),Dany,2991028,0
+15,Dany (1 crash / 10 windows),Dany,2991028,0
+16,Dany (1 crash / 10 windows),Dany,2991028,0
+17,Dany (1 crash / 10 windows),Dany,2991028,0
+18,Dany (1 crash / 10 windows),Dany,2991028,0
+19,Dany (1 crash / 10 windows),Dany,2991028,0
+20,Dany (1 crash / 10 windows),Dany,5982152,2991124
+21,Dany (1 crash / 10 windows),Dany,5982152,0
+22,Dany (1 crash / 10 windows),Dany,5982152,0
+23,Dany (1 crash / 10 windows),Dany,5982152,0
+24,Dany (1 crash / 10 windows),Dany,5982152,0
+25,Dany (1 crash / 10 windows),Dany,5982152,0
+26,Dany (1 crash / 10 windows),Dany,5982152,0
+27,Dany (1 crash / 10 windows),Dany,5982152,0
+28,Dany (1 crash / 10 windows),Dany,5982152,0
+29,Dany (1 crash / 10 windows),Dany,5982152,0
+30,Dany (1 crash / 10 windows),Dany,8973132,2990980
+31,Dany (1 crash / 10 windows),Dany,8973132,0
+32,Dany (1 crash / 10 windows),Dany,8973132,0
+33,Dany (1 crash / 10 windows),Dany,8973132,0
+34,Dany (1 crash / 10 windows),Dany,8973132,0
+35,Dany (1 crash / 10 windows),Dany,8973132,0
+36,Dany (1 crash / 10 windows),Dany,8973132,0
+37,Dany (1 crash / 10 windows),Dany,8973132,0
+38,Dany (1 crash / 10 windows),Dany,8973132,0
+39,Dany (1 crash / 10 windows),Dany,8973132,0
+40,Dany (1 crash / 10 windows),Dany,11963920,2990788
+41,Dany (1 crash / 10 windows),Dany,11963920,0
+42,Dany (1 crash / 10 windows),Dany,11963920,0
+43,Dany (1 crash / 10 windows),Dany,11963920,0
+44,Dany (1 crash / 10 windows),Dany,11963920,0
+45,Dany (1 crash / 10 windows),Dany,11963920,0
+46,Dany (1 crash / 10 windows),Dany,11963920,0
+47,Dany (1 crash / 10 windows),Dany,11963920,0
+48,Dany (1 crash / 10 windows),Dany,11963920,0
+49,Dany (1 crash / 10 windows),Dany,11963920,0
+50,Dany (1 crash / 10 windows),Dany,14954804,2990884
+51,Dany (1 crash / 10 windows),Dany,14954804,0
+52,Dany (1 crash / 10 windows),Dany,14954804,0
+53,Dany (1 crash / 10 windows),Dany,14954804,0
+54,Dany (1 crash / 10 windows),Dany,14954804,0
+55,Dany (1 crash / 10 windows),Dany,14954804,0
+56,Dany (1 crash / 10 windows),Dany,14954804,0
+57,Dany (1 crash / 10 windows),Dany,14954804,0
+58,Dany (1 crash / 10 windows),Dany,14954804,0
+59,Dany (1 crash / 10 windows),Dany,14954804,0
+60,Dany (1 crash / 10 windows),Dany,17945928,2991124
+61,Dany (1 crash / 10 windows),Dany,17945928,0
+62,Dany (1 crash / 10 windows),Dany,17945928,0
+63,Dany (1 crash / 10 windows),Dany,17945928,0
+64,Dany (1 crash / 10 windows),Dany,17945928,0
+65,Dany (1 crash / 10 windows),Dany,17945928,0
+66,Dany (1 crash / 10 windows),Dany,17945928,0
+67,Dany (1 crash / 10 windows),Dany,17945928,0
+68,Dany (1 crash / 10 windows),Dany,17945928,0
+69,Dany (1 crash / 10 windows),Dany,17945928,0
+70,Dany (1 crash / 10 windows),Dany,20936908,2990980
+71,Dany (1 crash / 10 windows),Dany,20936908,0
+72,Dany (1 crash / 10 windows),Dany,20936908,0
+73,Dany (1 crash / 10 windows),Dany,20936908,0
+74,Dany (1 crash / 10 windows),Dany,20936908,0
+75,Dany (1 crash / 10 windows),Dany,20936908,0
+76,Dany (1 crash / 10 windows),Dany,20936908,0
+77,Dany (1 crash / 10 windows),Dany,20936908,0
+78,Dany (1 crash / 10 windows),Dany,20936908,0
+79,Dany (1 crash / 10 windows),Dany,20936908,0
+80,Dany (1 crash / 10 windows),Dany,23927984,2991076
+81,Dany (1 crash / 10 windows),Dany,23927984,0
+82,Dany (1 crash / 10 windows),Dany,23927984,0
+83,Dany (1 crash / 10 windows),Dany,23927984,0
+84,Dany (1 crash / 10 windows),Dany,23927984,0
+85,Dany (1 crash / 10 windows),Dany,23927984,0
+86,Dany (1 crash / 10 windows),Dany,23927984,0
+87,Dany (1 crash / 10 windows),Dany,23927984,0
+88,Dany (1 crash / 10 windows),Dany,23927984,0
+89,Dany (1 crash / 10 windows),Dany,23927984,0
+90,Dany (1 crash / 10 windows),Dany,26919156,2991172
+91,Dany (1 crash / 10 windows),Dany,26919156,0
+92,Dany (1 crash / 10 windows),Dany,26919156,0
+93,Dany (1 crash / 10 windows),Dany,26919156,0
+94,Dany (1 crash / 10 windows),Dany,26919156,0
+95,Dany (1 crash / 10 windows),Dany,26919156,0
+96,Dany (1 crash / 10 windows),Dany,26919156,0
+97,Dany (1 crash / 10 windows),Dany,26919156,0
+98,Dany (1 crash / 10 windows),Dany,26919156,0
+99,Dany (1 crash / 10 windows),Dany,26919156,0
+100,Dany (1 crash / 10 windows),Dany,29910376,2991220
+1,Dany (1 crash / 5 windows),Dany,0,0
+2,Dany (1 crash / 5 windows),Dany,0,0
+3,Dany (1 crash / 5 windows),Dany,0,0
+4,Dany (1 crash / 5 windows),Dany,0,0
+5,Dany (1 crash / 5 windows),Dany,2990596,2990596
+6,Dany (1 crash / 5 windows),Dany,2990596,0
+7,Dany (1 crash / 5 windows),Dany,2990596,0
+8,Dany (1 crash / 5 windows),Dany,2990596,0
+9,Dany (1 crash / 5 windows),Dany,2990596,0
+10,Dany (1 crash / 5 windows),Dany,5981624,2991028
+11,Dany (1 crash / 5 windows),Dany,5981624,0
+12,Dany (1 crash / 5 windows),Dany,5981624,0
+13,Dany (1 crash / 5 windows),Dany,5981624,0
+14,Dany (1 crash / 5 windows),Dany,5981624,0
+15,Dany (1 crash / 5 windows),Dany,8972556,2990932
+16,Dany (1 crash / 5 windows),Dany,8972556,0
+17,Dany (1 crash / 5 windows),Dany,8972556,0
+18,Dany (1 crash / 5 windows),Dany,8972556,0
+19,Dany (1 crash / 5 windows),Dany,8972556,0
+20,Dany (1 crash / 5 windows),Dany,11963680,2991124
+21,Dany (1 crash / 5 windows),Dany,11963680,0
+22,Dany (1 crash / 5 windows),Dany,11963680,0
+23,Dany (1 crash / 5 windows),Dany,11963680,0
+24,Dany (1 crash / 5 windows),Dany,11963680,0
+25,Dany (1 crash / 5 windows),Dany,14954804,2991124
+26,Dany (1 crash / 5 windows),Dany,14954804,0
+27,Dany (1 crash / 5 windows),Dany,14954804,0
+28,Dany (1 crash / 5 windows),Dany,14954804,0
+29,Dany (1 crash / 5 windows),Dany,14954804,0
+30,Dany (1 crash / 5 windows),Dany,17945784,2990980
+31,Dany (1 crash / 5 windows),Dany,17945784,0
+32,Dany (1 crash / 5 windows),Dany,17945784,0
+33,Dany (1 crash / 5 windows),Dany,17945784,0
+34,Dany (1 crash / 5 windows),Dany,17945784,0
+35,Dany (1 crash / 5 windows),Dany,20936380,2990596
+36,Dany (1 crash / 5 windows),Dany,20936380,0
+37,Dany (1 crash / 5 windows),Dany,20936380,0
+38,Dany (1 crash / 5 windows),Dany,20936380,0
+39,Dany (1 crash / 5 windows),Dany,20936380,0
+40,Dany (1 crash / 5 windows),Dany,23927168,2990788
+41,Dany (1 crash / 5 windows),Dany,23927168,0
+42,Dany (1 crash / 5 windows),Dany,23927168,0
+43,Dany (1 crash / 5 windows),Dany,23927168,0
+44,Dany (1 crash / 5 windows),Dany,23927168,0
+45,Dany (1 crash / 5 windows),Dany,26918292,2991124
+46,Dany (1 crash / 5 windows),Dany,26918292,0
+47,Dany (1 crash / 5 windows),Dany,26918292,0
+48,Dany (1 crash / 5 windows),Dany,26918292,0
+49,Dany (1 crash / 5 windows),Dany,26918292,0
+50,Dany (1 crash / 5 windows),Dany,29909176,2990884
+51,Dany (1 crash / 5 windows),Dany,29909176,0
+52,Dany (1 crash / 5 windows),Dany,29909176,0
+53,Dany (1 crash / 5 windows),Dany,29909176,0
+54,Dany (1 crash / 5 windows),Dany,29909176,0
+55,Dany (1 crash / 5 windows),Dany,32900252,2991076
+56,Dany (1 crash / 5 windows),Dany,32900252,0
+57,Dany (1 crash / 5 windows),Dany,32900252,0
+58,Dany (1 crash / 5 windows),Dany,32900252,0
+59,Dany (1 crash / 5 windows),Dany,32900252,0
+60,Dany (1 crash / 5 windows),Dany,35891376,2991124
+61,Dany (1 crash / 5 windows),Dany,35891376,0
+62,Dany (1 crash / 5 windows),Dany,35891376,0
+63,Dany (1 crash / 5 windows),Dany,35891376,0
+64,Dany (1 crash / 5 windows),Dany,35891376,0
+65,Dany (1 crash / 5 windows),Dany,38882548,2991172
+66,Dany (1 crash / 5 windows),Dany,38882548,0
+67,Dany (1 crash / 5 windows),Dany,38882548,0
+68,Dany (1 crash / 5 windows),Dany,38882548,0
+69,Dany (1 crash / 5 windows),Dany,38882548,0
+70,Dany (1 crash / 5 windows),Dany,41873528,2990980
+71,Dany (1 crash / 5 windows),Dany,41873528,0
+72,Dany (1 crash / 5 windows),Dany,41873528,0
+73,Dany (1 crash / 5 windows),Dany,41873528,0
+74,Dany (1 crash / 5 windows),Dany,41873528,0
+75,Dany (1 crash / 5 windows),Dany,44864604,2991076
+76,Dany (1 crash / 5 windows),Dany,44864604,0
+77,Dany (1 crash / 5 windows),Dany,44864604,0
+78,Dany (1 crash / 5 windows),Dany,44864604,0
+79,Dany (1 crash / 5 windows),Dany,44864604,0
+80,Dany (1 crash / 5 windows),Dany,47855680,2991076
+81,Dany (1 crash / 5 windows),Dany,47855680,0
+82,Dany (1 crash / 5 windows),Dany,47855680,0
+83,Dany (1 crash / 5 windows),Dany,47855680,0
+84,Dany (1 crash / 5 windows),Dany,47855680,0
+85,Dany (1 crash / 5 windows),Dany,50846804,2991124
+86,Dany (1 crash / 5 windows),Dany,50846804,0
+87,Dany (1 crash / 5 windows),Dany,50846804,0
+88,Dany (1 crash / 5 windows),Dany,50846804,0
+89,Dany (1 crash / 5 windows),Dany,50846804,0
+90,Dany (1 crash / 5 windows),Dany,53837976,2991172
+91,Dany (1 crash / 5 windows),Dany,53837976,0
+92,Dany (1 crash / 5 windows),Dany,53837976,0
+93,Dany (1 crash / 5 windows),Dany,53837976,0
+94,Dany (1 crash / 5 windows),Dany,53837976,0
+95,Dany (1 crash / 5 windows),Dany,56829052,2991076
+96,Dany (1 crash / 5 windows),Dany,56829052,0
+97,Dany (1 crash / 5 windows),Dany,56829052,0
+98,Dany (1 crash / 5 windows),Dany,56829052,0
+99,Dany (1 crash / 5 windows),Dany,56829052,0
+100,Dany (1 crash / 5 windows),Dany,59820272,2991220
+1,Dany (1 crash / window),Dany,2722048,2722048
+2,Dany (1 crash / window),Dany,5482328,2760280
+3,Dany (1 crash / window),Dany,8242080,2759752
+4,Dany (1 crash / window),Dany,11002216,2760136
+5,Dany (1 crash / window),Dany,13762160,2759944
+6,Dany (1 crash / window),Dany,16522344,2760184
+7,Dany (1 crash / window),Dany,19282576,2760232
+8,Dany (1 crash / window),Dany,22042856,2760280
+9,Dany (1 crash / window),Dany,24803040,2760184
+10,Dany (1 crash / window),Dany,27563176,2760136
+11,Dany (1 crash / window),Dany,30323312,2760136
+12,Dany (1 crash / window),Dany,33083256,2759944
+13,Dany (1 crash / window),Dany,35843488,2760232
+14,Dany (1 crash / window),Dany,38603720,2760232
+15,Dany (1 crash / window),Dany,41363904,2760184
+16,Dany (1 crash / window),Dany,44123848,2759944
+17,Dany (1 crash / window),Dany,46884128,2760280
+18,Dany (1 crash / window),Dany,49644216,2760088
+19,Dany (1 crash / window),Dany,52404400,2760184
+20,Dany (1 crash / window),Dany,55164536,2760136
+21,Dany (1 crash / window),Dany,57924672,2760136
+22,Dany (1 crash / window),Dany,60684712,2760040
+23,Dany (1 crash / window),Dany,63444896,2760184
+24,Dany (1 crash / window),Dany,66205032,2760136
+25,Dany (1 crash / window),Dany,68965168,2760136
+26,Dany (1 crash / window),Dany,71725400,2760232
+27,Dany (1 crash / window),Dany,74485440,2760040
+28,Dany (1 crash / window),Dany,77245624,2760184
+29,Dany (1 crash / window),Dany,80005712,2760088
+30,Dany (1 crash / window),Dany,82765848,2760136
+31,Dany (1 crash / window),Dany,85525840,2759992
+32,Dany (1 crash / window),Dany,88285928,2760088
+33,Dany (1 crash / window),Dany,91046112,2760184
+34,Dany (1 crash / window),Dany,93806296,2760184
+35,Dany (1 crash / window),Dany,96565904,2759608
+36,Dany (1 crash / window),Dany,99326040,2760136
+37,Dany (1 crash / window),Dany,102086272,2760232
+38,Dany (1 crash / window),Dany,104846360,2760088
+39,Dany (1 crash / window),Dany,107606496,2760136
+40,Dany (1 crash / window),Dany,110366728,2760232
+41,Dany (1 crash / window),Dany,113126816,2760088
+42,Dany (1 crash / window),Dany,115886904,2760088
+43,Dany (1 crash / window),Dany,118647040,2760136
+44,Dany (1 crash / window),Dany,121407272,2760232
+45,Dany (1 crash / window),Dany,124167504,2760232
+46,Dany (1 crash / window),Dany,126927640,2760136
+47,Dany (1 crash / window),Dany,129687872,2760232
+48,Dany (1 crash / window),Dany,132448104,2760232
+49,Dany (1 crash / window),Dany,135208096,2759992
+50,Dany (1 crash / window),Dany,137968280,2760184
+51,Dany (1 crash / window),Dany,140728512,2760232
+52,Dany (1 crash / window),Dany,143488696,2760184
+53,Dany (1 crash / window),Dany,146248832,2760136
+54,Dany (1 crash / window),Dany,149008968,2760136
+55,Dany (1 crash / window),Dany,151769152,2760184
+56,Dany (1 crash / window),Dany,154529336,2760184
+57,Dany (1 crash / window),Dany,157289472,2760136
+58,Dany (1 crash / window),Dany,160049608,2760136
+59,Dany (1 crash / window),Dany,162809792,2760184
+60,Dany (1 crash / window),Dany,165570024,2760232
+61,Dany (1 crash / window),Dany,168330064,2760040
+62,Dany (1 crash / window),Dany,171090200,2760136
+63,Dany (1 crash / window),Dany,173850336,2760136
+64,Dany (1 crash / window),Dany,176610328,2759992
+65,Dany (1 crash / window),Dany,179370608,2760280
+66,Dany (1 crash / window),Dany,182130792,2760184
+67,Dany (1 crash / window),Dany,184890544,2759752
+68,Dany (1 crash / window),Dany,187650680,2760136
+69,Dany (1 crash / window),Dany,190410864,2760184
+70,Dany (1 crash / window),Dany,193171144,2760280
+71,Dany (1 crash / window),Dany,195931424,2760280
+72,Dany (1 crash / window),Dany,198691560,2760136
+73,Dany (1 crash / window),Dany,201451696,2760136
+74,Dany (1 crash / window),Dany,204211832,2760136
+75,Dany (1 crash / window),Dany,206971968,2760136
+76,Dany (1 crash / window),Dany,209732056,2760088
+77,Dany (1 crash / window),Dany,212492192,2760136
+78,Dany (1 crash / window),Dany,215252184,2759992
+79,Dany (1 crash / window),Dany,218012224,2760040
+80,Dany (1 crash / window),Dany,220772408,2760184
+81,Dany (1 crash / window),Dany,223532544,2760136
+82,Dany (1 crash / window),Dany,226292776,2760232
+83,Dany (1 crash / window),Dany,229052864,2760088
+84,Dany (1 crash / window),Dany,231813096,2760232
+85,Dany (1 crash / window),Dany,234573232,2760136
+86,Dany (1 crash / window),Dany,237333320,2760088
+87,Dany (1 crash / window),Dany,240093456,2760136
+88,Dany (1 crash / window),Dany,242853688,2760232
+89,Dany (1 crash / window),Dany,245613920,2760232
+90,Dany (1 crash / window),Dany,248374152,2760232
+91,Dany (1 crash / window),Dany,251134240,2760088
+92,Dany (1 crash / window),Dany,253894520,2760280
+93,Dany (1 crash / window),Dany,256654800,2760280
+94,Dany (1 crash / window),Dany,259414984,2760184
+95,Dany (1 crash / window),Dany,262175168,2760184
+96,Dany (1 crash / window),Dany,264935352,2760184
+97,Dany (1 crash / window),Dany,267695632,2760280
+98,Dany (1 crash / window),Dany,270455912,2760280
+99,Dany (1 crash / window),Dany,273215472,2759560
+100,Dany (1 crash / window),Dany,275975704,2760232

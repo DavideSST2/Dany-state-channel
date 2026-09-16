@@ -1,0 +1,87 @@
+<svg viewBox="0 0 880 520" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="880" height="520" fill="#fcfcfb"/>
+<text x="440" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#0b0b0b">Total gas used vs. number of simultaneous disputers (k)</text>
+<g transform="translate(92,64)">
+<line x1="0" y1="360" x2="752" y2="360" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="364" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">0</text>
+<line x1="0" y1="240" x2="752" y2="240" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="244" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">5.0M</text>
+<line x1="0" y1="120" x2="752" y2="120" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="124" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">10M</text>
+<line x1="0" y1="0" x2="752" y2="0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="4" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">15M</text>
+<line x1="0" y1="360" x2="752" y2="360" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="0" y1="360" x2="0" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="0" y="380" text-anchor="middle" font-size="12" fill="#898781">1</text>
+<line x1="94" y1="360" x2="94" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="94" y="380" text-anchor="middle" font-size="12" fill="#898781">2</text>
+<line x1="188" y1="360" x2="188" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="188" y="380" text-anchor="middle" font-size="12" fill="#898781">3</text>
+<line x1="282" y1="360" x2="282" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="282" y="380" text-anchor="middle" font-size="12" fill="#898781">4</text>
+<line x1="376" y1="360" x2="376" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="376" y="380" text-anchor="middle" font-size="12" fill="#898781">5</text>
+<line x1="470" y1="360" x2="470" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="470" y="380" text-anchor="middle" font-size="12" fill="#898781">6</text>
+<line x1="564" y1="360" x2="564" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="564" y="380" text-anchor="middle" font-size="12" fill="#898781">7</text>
+<line x1="658" y1="360" x2="658" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="658" y="380" text-anchor="middle" font-size="12" fill="#898781">8</text>
+<line x1="752" y1="360" x2="752" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="752" y="380" text-anchor="middle" font-size="12" fill="#898781">9</text>
+<text x="376" y="412" text-anchor="middle" font-size="13" fill="#52514e">Simultaneous disputers (k)</text>
+<text x="-180" y="-68" transform="rotate(-90)" text-anchor="middle" font-size="13" fill="#52514e">Total gas used</text>
+<path d="M 0 90.476496 L 94 93.34728000000001 L 188 96.21806399999997 L 282 99.08884799999998 L 376 101.959632 L 470 104.83041600000001 L 564 107.70120000000003 L 658 110.57198399999999 L 752 113.442768" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="90.476496" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="94" cy="93.34728000000001" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="188" cy="96.21806399999997" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="282" cy="99.08884799999998" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="101.959632" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="470" cy="104.83041600000001" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="564" cy="107.70120000000003" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="658" cy="110.57198399999999" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="113.442768" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 87.60571200000004 L 94 87.60571200000004 L 188 87.60571200000004 L 282 87.60571200000004 L 376 87.60571200000004 L 470 87.60571200000004 L 564 87.60571200000004 L 658 87.60571200000004 L 752 87.60571200000004" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="94" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="188" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="282" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="470" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="564" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="658" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="87.60571200000004" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 280.58676 L 94 285.814848 L 188 291.042936 L 282 296.271024 L 376 301.49911199999997 L 470 306.7272 L 564 311.955288 L 658 317.183376 L 752 322.411464" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="280.58676" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="94" cy="285.814848" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="188" cy="291.042936" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="282" cy="296.271024" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="301.49911199999997" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="470" cy="306.7272" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="564" cy="311.955288" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="658" cy="317.183376" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="322.411464" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 320.662824 L 94 315.434736 L 188 310.206648 L 282 304.97856 L 376 299.750472 L 470 294.522384 L 564 289.29429600000003 L 658 284.066208 L 752 278.83812" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="320.662824" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="94" cy="315.434736" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="188" cy="310.206648" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="282" cy="304.97856" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="299.750472" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="470" cy="294.522384" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="564" cy="289.29429600000003" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="658" cy="284.066208" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="278.83812" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="746" cy="102.442768" r="3" fill="#2a78d6"/><text x="736" y="105.442768" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">10M</text>
+<circle cx="746" cy="76.60571200000004" r="3" fill="#2a78d6"/><text x="736" y="79.60571200000004" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">11M</text>
+<circle cx="746" cy="311.411464" r="3" fill="#eb6834"/><text x="736" y="314.411464" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">1.6M</text>
+<circle cx="746" cy="267.83812" r="3" fill="#eb6834"/><text x="736" y="270.83812" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">3.4M</text>
+</g>
+<line x1="92" y1="496" x2="114" y2="496" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<text x="120" y="500" font-size="12" fill="#52514e">OFDS (crash)</text>
+<line x1="226" y1="496" x2="248" y2="496" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7,5" stroke-linecap="round"/>
+<text x="254" y="500" font-size="12" fill="#52514e">OFDS (grief)</text>
+<line x1="360" y1="496" x2="382" y2="496" stroke="#eb6834" stroke-width="2" stroke-linecap="round"/>
+<text x="388" y="500" font-size="12" fill="#52514e">Dany (crash)</text>
+<line x1="494" y1="496" x2="516" y2="496" stroke="#eb6834" stroke-width="2" stroke-dasharray="7,5" stroke-linecap="round"/>
+<text x="522" y="500" font-size="12" fill="#52514e">Dany (grief)</text>
+</svg>

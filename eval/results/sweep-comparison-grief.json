@@ -1,0 +1,5602 @@
+[
+  {
+    "round": 1,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "2958483",
+    "gasThisRound": "2958483"
+  },
+  {
+    "round": 2,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "5921609",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 3,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "8884675",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 4,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "11847801",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 5,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "14810927",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 6,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "17774053",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 7,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "20737179",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 8,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "23700305",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 9,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "26663551",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 10,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "29626857",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 11,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "32590043",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 12,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "35553169",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 13,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "38516295",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 14,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "41479541",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 15,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "44442667",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 16,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "47405913",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 17,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "50369159",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 18,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "53332285",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 19,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "56295351",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 20,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "59258537",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 21,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "62221423",
+    "gasThisRound": "2962886"
+  },
+  {
+    "round": 22,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "65184429",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 23,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "68147495",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 24,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "71110501",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 25,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "74073687",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 26,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "77036633",
+    "gasThisRound": "2962946"
+  },
+  {
+    "round": 27,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "79999759",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 28,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "82963005",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 29,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "85926011",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 30,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "88889017",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 31,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "91852143",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 32,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "94815389",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 33,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "97778515",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 34,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "100741641",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 35,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "103704887",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 36,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "106668073",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 37,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "109631259",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 38,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "112594385",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 39,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "115557511",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 40,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "118520697",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 41,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "121483643",
+    "gasThisRound": "2962946"
+  },
+  {
+    "round": 42,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "124446709",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 43,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "127409835",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 44,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "130372841",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 45,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "133336027",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 46,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "136299273",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 47,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "139262579",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 48,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "142225825",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 49,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "145189071",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 50,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "148152317",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 51,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "151115623",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 52,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "154078809",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 53,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "157042055",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 54,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "160005241",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 55,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "162968427",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 56,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "165931673",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 57,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "168894799",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 58,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "171857925",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 59,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "174820811",
+    "gasThisRound": "2962886"
+  },
+  {
+    "round": 60,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "177783997",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 61,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "180747123",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 62,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "183710069",
+    "gasThisRound": "2962946"
+  },
+  {
+    "round": 63,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "186673315",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 64,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "189636621",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 65,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "192599567",
+    "gasThisRound": "2962946"
+  },
+  {
+    "round": 66,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "195562693",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 67,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "198525819",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 68,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "201488705",
+    "gasThisRound": "2962886"
+  },
+  {
+    "round": 69,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "204451891",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 70,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "207414897",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 71,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "210378023",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 72,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "213341269",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 73,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "216304455",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 74,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "219267701",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 75,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "222230947",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 76,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "225194073",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 77,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "228157199",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 78,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "231120445",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 79,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "234083691",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 80,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "237046937",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 81,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "240009943",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 82,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "242973249",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 83,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "245936495",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 84,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "248899561",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 85,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "251862507",
+    "gasThisRound": "2962946"
+  },
+  {
+    "round": 86,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "254825813",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 87,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "257788999",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 88,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "260752245",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 89,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "263714891",
+    "gasThisRound": "2962646"
+  },
+  {
+    "round": 90,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "266678137",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 91,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "269641143",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 92,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "272604329",
+    "gasThisRound": "2963186"
+  },
+  {
+    "round": 93,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "275567635",
+    "gasThisRound": "2963306"
+  },
+  {
+    "round": 94,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "278530641",
+    "gasThisRound": "2963006"
+  },
+  {
+    "round": 95,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "281493767",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 96,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "284456833",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 97,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "287419959",
+    "gasThisRound": "2963126"
+  },
+  {
+    "round": 98,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "290383025",
+    "gasThisRound": "2963066"
+  },
+  {
+    "round": 99,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "293346271",
+    "gasThisRound": "2963246"
+  },
+  {
+    "round": 100,
+    "series": "OFDS",
+    "protocol": "OFDS",
+    "cumulativeGas": "296309037",
+    "gasThisRound": "2962766"
+  },
+  {
+    "round": 1,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 2,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 3,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 4,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 5,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 6,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 7,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 8,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 9,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 10,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 11,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 12,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 13,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 14,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 15,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 16,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 17,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 18,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 19,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 20,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 21,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 22,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 23,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 24,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 25,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 26,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 27,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 28,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 29,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 30,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 31,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 32,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 33,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 34,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 35,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 36,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 37,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 38,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 39,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 40,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 41,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 42,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 43,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 44,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 45,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 46,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 47,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 48,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 49,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 50,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 51,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 52,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 53,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 54,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 55,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 56,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 57,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 58,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 59,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 60,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 61,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 62,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 63,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 64,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 65,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 66,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 67,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 68,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 69,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 70,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 71,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 72,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 73,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 74,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 75,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 76,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 77,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 78,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 79,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 80,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 81,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 82,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 83,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 84,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 85,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 86,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 87,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 88,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 89,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 90,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 91,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 92,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 93,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 94,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 95,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 96,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 97,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 98,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 99,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 100,
+    "series": "Dany (no disputes)",
+    "protocol": "Dany",
+    "cumulativeGas": "172033",
+    "gasThisRound": "172033"
+  },
+  {
+    "round": 1,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 2,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 3,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 4,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 5,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 6,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 7,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 8,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 9,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 10,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 11,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 12,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 13,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 14,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 15,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 16,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 17,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 18,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 19,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 20,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 21,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 22,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 23,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 24,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 25,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 26,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 27,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 28,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 29,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 30,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 31,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 32,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 33,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 34,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 35,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 36,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 37,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 38,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 39,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 40,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 41,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 42,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 43,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 44,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 45,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 46,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 47,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 48,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 49,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 50,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 51,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 52,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 53,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 54,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 55,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 56,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 57,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 58,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 59,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 60,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 61,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 62,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 63,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 64,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 65,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 66,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 67,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 68,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 69,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 70,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 71,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 72,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 73,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 74,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 75,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 76,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 77,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 78,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 79,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 80,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 81,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 82,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 83,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 84,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 85,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 86,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 87,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 88,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 89,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 90,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 91,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 92,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 93,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 94,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 95,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 96,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 97,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 98,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 99,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 100,
+    "series": "Dany (1 grief / 100 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246012",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 1,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 2,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 3,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 4,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 5,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 6,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 7,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 8,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 9,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 10,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 11,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 12,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 13,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 14,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 15,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 16,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 17,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 18,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 19,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 20,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 21,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 22,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 23,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 24,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 25,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 26,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 27,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 28,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 29,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 30,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 31,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 32,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 33,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 34,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 35,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 36,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 37,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 38,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 39,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 40,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 41,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 42,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 43,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 44,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 45,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 46,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 47,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 48,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 49,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 50,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "2245940"
+  },
+  {
+    "round": 51,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 52,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 53,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 54,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 55,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 56,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 57,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 58,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 59,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 60,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 61,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 62,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 63,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 64,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 65,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 66,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 67,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 68,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 69,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 70,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 71,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 72,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 73,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 74,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 75,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 76,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 77,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 78,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 79,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 80,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 81,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 82,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 83,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 84,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 85,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 86,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 87,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 88,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 89,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 90,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 91,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 92,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 93,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 94,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 95,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 96,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 97,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 98,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 99,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 100,
+    "series": "Dany (1 grief / 50 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4491952",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 1,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 2,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 3,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 4,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 5,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 6,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 7,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 8,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 9,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 10,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 11,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 12,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 13,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 14,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 15,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 16,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 17,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 18,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 19,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 20,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "2246072"
+  },
+  {
+    "round": 21,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 22,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 23,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 24,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 25,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 26,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 27,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 28,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 29,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 30,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 31,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 32,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 33,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 34,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 35,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 36,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 37,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 38,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 39,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246072",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 40,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "2245988"
+  },
+  {
+    "round": 41,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 42,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 43,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 44,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 45,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 46,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 47,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 48,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 49,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 50,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 51,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 52,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 53,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 54,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 55,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 56,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 57,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 58,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 59,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 60,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 61,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 62,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 63,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 64,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 65,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 66,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 67,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 68,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 69,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 70,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 71,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 72,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 73,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 74,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 75,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 76,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 77,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 78,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 79,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 80,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "2246060"
+  },
+  {
+    "round": 81,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 82,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 83,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 84,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 85,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 86,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 87,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 88,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 89,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 90,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 91,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 92,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 93,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 94,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 95,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 96,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 97,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 98,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 99,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 100,
+    "series": "Dany (1 grief / 20 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230216",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 1,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 2,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 3,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 4,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 5,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 6,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 7,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 8,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 9,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 10,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "2246048"
+  },
+  {
+    "round": 11,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 12,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 13,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 14,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 15,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 16,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 17,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 18,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 19,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2246048",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 20,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "2246072"
+  },
+  {
+    "round": 21,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 22,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 23,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 24,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 25,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 26,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 27,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 28,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 29,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4492120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 30,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 31,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 32,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 33,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 34,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 35,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 36,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 37,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 38,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 39,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 40,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "2245988"
+  },
+  {
+    "round": 41,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 42,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 43,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 44,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 45,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 46,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 47,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 48,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 49,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 50,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "2245940"
+  },
+  {
+    "round": 51,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 52,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 53,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 54,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 55,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 56,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 57,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 58,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 59,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230060",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 60,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 61,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 62,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 63,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 64,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 65,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 66,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 67,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 68,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 69,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 70,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "2246000"
+  },
+  {
+    "round": 71,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 72,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 73,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 74,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 75,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 76,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 77,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 78,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 79,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722144",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 80,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "2246060"
+  },
+  {
+    "round": 81,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 82,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 83,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 84,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 85,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 86,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 87,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 88,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 89,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968204",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 90,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 91,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 92,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 93,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 94,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 95,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 96,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 97,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 98,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 99,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214288",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 100,
+    "series": "Dany (1 grief / 10 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "22460300",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 1,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 2,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 3,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 4,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "0",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 5,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "2245940"
+  },
+  {
+    "round": 6,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 7,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 8,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 9,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "2245940",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 10,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4491988",
+    "gasThisRound": "2246048"
+  },
+  {
+    "round": 11,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4491988",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 12,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4491988",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 13,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4491988",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 14,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "4491988",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 15,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738024",
+    "gasThisRound": "2246036"
+  },
+  {
+    "round": 16,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738024",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 17,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738024",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 18,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738024",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 19,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "6738024",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 20,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984096",
+    "gasThisRound": "2246072"
+  },
+  {
+    "round": 21,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984096",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 22,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984096",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 23,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984096",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 24,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "8984096",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 25,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230180",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 26,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 27,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 28,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 29,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "11230180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 30,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476192",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 31,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476192",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 32,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476192",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 33,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476192",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 34,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "13476192",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 35,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722132",
+    "gasThisRound": "2245940"
+  },
+  {
+    "round": 36,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 37,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 38,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 39,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "15722132",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 40,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968120",
+    "gasThisRound": "2245988"
+  },
+  {
+    "round": 41,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 42,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 43,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 44,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "17968120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 45,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214180",
+    "gasThisRound": "2246060"
+  },
+  {
+    "round": 46,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 47,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 48,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 49,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "20214180",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 50,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "22460120",
+    "gasThisRound": "2245940"
+  },
+  {
+    "round": 51,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "22460120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 52,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "22460120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 53,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "22460120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 54,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "22460120",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 55,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "24706168",
+    "gasThisRound": "2246048"
+  },
+  {
+    "round": 56,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "24706168",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 57,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "24706168",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 58,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "24706168",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 59,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "24706168",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 60,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "26952252",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 61,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "26952252",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 62,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "26952252",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 63,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "26952252",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 64,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "26952252",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 65,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "29198336",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 66,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "29198336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 67,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "29198336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 68,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "29198336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 69,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "29198336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 70,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "31444336",
+    "gasThisRound": "2246000"
+  },
+  {
+    "round": 71,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "31444336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 72,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "31444336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 73,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "31444336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 74,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "31444336",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 75,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "33690408",
+    "gasThisRound": "2246072"
+  },
+  {
+    "round": 76,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "33690408",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 77,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "33690408",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 78,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "33690408",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 79,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "33690408",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 80,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "35936468",
+    "gasThisRound": "2246060"
+  },
+  {
+    "round": 81,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "35936468",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 82,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "35936468",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 83,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "35936468",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 84,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "35936468",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 85,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "38182516",
+    "gasThisRound": "2246048"
+  },
+  {
+    "round": 86,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "38182516",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 87,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "38182516",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 88,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "38182516",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 89,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "38182516",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 90,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "40428600",
+    "gasThisRound": "2246084"
+  },
+  {
+    "round": 91,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "40428600",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 92,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "40428600",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 93,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "40428600",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 94,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "40428600",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 95,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "42674660",
+    "gasThisRound": "2246060"
+  },
+  {
+    "round": 96,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "42674660",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 97,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "42674660",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 98,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "42674660",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 99,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "42674660",
+    "gasThisRound": "0"
+  },
+  {
+    "round": 100,
+    "series": "Dany (1 grief / 5 windows)",
+    "protocol": "Dany",
+    "cumulativeGas": "44920672",
+    "gasThisRound": "2246012"
+  },
+  {
+    "round": 1,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "2163866",
+    "gasThisRound": "2163866"
+  },
+  {
+    "round": 2,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "4352203",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 3,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "6540420",
+    "gasThisRound": "2188217"
+  },
+  {
+    "round": 4,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "8728673",
+    "gasThisRound": "2188253"
+  },
+  {
+    "round": 5,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "10916950",
+    "gasThisRound": "2188277"
+  },
+  {
+    "round": 6,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "13105287",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 7,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "15293648",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 8,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "17481925",
+    "gasThisRound": "2188277"
+  },
+  {
+    "round": 9,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "19670250",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 10,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "21858575",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 11,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "24046768",
+    "gasThisRound": "2188193"
+  },
+  {
+    "round": 12,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "26235057",
+    "gasThisRound": "2188289"
+  },
+  {
+    "round": 13,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "28423418",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 14,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "30611719",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 15,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "32800068",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 16,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "34988333",
+    "gasThisRound": "2188265"
+  },
+  {
+    "round": 17,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "37176694",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 18,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "39364947",
+    "gasThisRound": "2188253"
+  },
+  {
+    "round": 19,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "41553296",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 20,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "43741621",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 21,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "45929946",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 22,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "48118199",
+    "gasThisRound": "2188253"
+  },
+  {
+    "round": 23,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "50306536",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 24,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "52494873",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 25,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "54683210",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 26,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "56871571",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 27,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "59059860",
+    "gasThisRound": "2188289"
+  },
+  {
+    "round": 28,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "61248197",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 29,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "63436486",
+    "gasThisRound": "2188289"
+  },
+  {
+    "round": 30,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "65624787",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 31,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "67813076",
+    "gasThisRound": "2188289"
+  },
+  {
+    "round": 32,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "70001389",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 33,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "72189702",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 34,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "74378051",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 35,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "76566244",
+    "gasThisRound": "2188193"
+  },
+  {
+    "round": 36,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "78754581",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 37,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "80942834",
+    "gasThisRound": "2188253"
+  },
+  {
+    "round": 38,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "83131087",
+    "gasThisRound": "2188253"
+  },
+  {
+    "round": 39,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "85319316",
+    "gasThisRound": "2188229"
+  },
+  {
+    "round": 40,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "87507665",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 41,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "89695978",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 42,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "91884219",
+    "gasThisRound": "2188241"
+  },
+  {
+    "round": 43,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "94072544",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 44,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "96260881",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 45,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "98449218",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 46,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "100637495",
+    "gasThisRound": "2188277"
+  },
+  {
+    "round": 47,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "102825796",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 48,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "105014145",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 49,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "107202374",
+    "gasThisRound": "2188229"
+  },
+  {
+    "round": 50,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "109390639",
+    "gasThisRound": "2188265"
+  },
+  {
+    "round": 51,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "111578988",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 52,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "113767337",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 53,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "115955650",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 54,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "118143963",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 55,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "120332288",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 56,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "122520589",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 57,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "124708926",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 58,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "126897239",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 59,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "129085564",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 60,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "131273925",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 61,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "133462166",
+    "gasThisRound": "2188241"
+  },
+  {
+    "round": 62,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "135650503",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 63,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "137838840",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 64,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "140027117",
+    "gasThisRound": "2188277"
+  },
+  {
+    "round": 65,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "142215478",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 66,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "144403827",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 67,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "146592056",
+    "gasThisRound": "2188229"
+  },
+  {
+    "round": 68,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "148780369",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 69,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "150968646",
+    "gasThisRound": "2188277"
+  },
+  {
+    "round": 70,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "153156971",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 71,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "155345320",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 72,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "157533621",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 73,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "159721862",
+    "gasThisRound": "2188241"
+  },
+  {
+    "round": 74,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "161910187",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 75,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "164098524",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 76,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "166286825",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 77,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "168475150",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 78,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "170663439",
+    "gasThisRound": "2188289"
+  },
+  {
+    "round": 79,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "172851728",
+    "gasThisRound": "2188289"
+  },
+  {
+    "round": 80,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "175040065",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 81,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "177228402",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 82,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "179416703",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 83,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "181605028",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 84,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "183793389",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 85,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "185981690",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 86,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "188170015",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 87,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "190358328",
+    "gasThisRound": "2188313"
+  },
+  {
+    "round": 88,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "192546665",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 89,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "194735014",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 90,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "196923363",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 91,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "199111628",
+    "gasThisRound": "2188265"
+  },
+  {
+    "round": 92,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "201300001",
+    "gasThisRound": "2188373"
+  },
+  {
+    "round": 93,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "203488302",
+    "gasThisRound": "2188301"
+  },
+  {
+    "round": 94,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "205676627",
+    "gasThisRound": "2188325"
+  },
+  {
+    "round": 95,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "207864964",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 96,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "210053301",
+    "gasThisRound": "2188337"
+  },
+  {
+    "round": 97,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "212241662",
+    "gasThisRound": "2188361"
+  },
+  {
+    "round": 98,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "214430011",
+    "gasThisRound": "2188349"
+  },
+  {
+    "round": 99,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "216618204",
+    "gasThisRound": "2188193"
+  },
+  {
+    "round": 100,
+    "series": "Dany (1 grief / window)",
+    "protocol": "Dany",
+    "cumulativeGas": "218806469",
+    "gasThisRound": "2188265"
+  }
+]

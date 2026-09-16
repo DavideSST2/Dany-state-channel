@@ -1,0 +1,17 @@
+sweep,paramLabel,protocol,numParticipants,viewSize,numRounds,disputeKind,disputeCount,disputeRound,error,totalGasUsed,txCount,gas_submitView,gas_finalize,gas_openDispute,gas_openDisputeWithProof,gas_prove,gas_resolve
+viewsize,0,OFDS,4,0,5,,0,0,,264472,5,0,264472,0,0,0,0
+viewsize,0,Dany,4,0,5,,0,0,,121052,1,0,0,0,0,121052,0
+viewsize,1,OFDS,4,1,5,,0,0,,2863966,25,2420354,443612,0,0,0,0
+viewsize,1,Dany,4,1,5,,0,0,,160864,1,0,0,0,0,160864,0
+viewsize,2,OFDS,4,2,5,,0,0,,4088085,25,3564828,523257,0,0,0,0
+viewsize,2,Dany,4,2,5,,0,0,,160840,1,0,0,0,0,160840,0
+viewsize,5,OFDS,4,5,5,,0,0,,7761210,25,6999018,762192,0,0,0,0
+viewsize,5,Dany,4,5,5,,0,0,,160852,1,0,0,0,0,160852,0
+viewsize,10,OFDS,4,10,5,,0,0,,13884493,25,12724036,1160457,0,0,0,0
+viewsize,10,Dany,4,10,5,,0,0,,160864,1,0,0,0,0,160864,0
+viewsize,20,OFDS,4,20,5,,0,0,,26133610,25,24176508,1957102,0,0,0,0
+viewsize,20,Dany,4,20,5,,0,0,,160876,1,0,0,0,0,160876,0
+viewsize,50,OFDS,4,50,5,,0,0,,62903636,25,58555644,4347992,0,0,0,0
+viewsize,50,Dany,4,50,5,,0,0,,160876,1,0,0,0,0,160876,0
+viewsize,100,OFDS,4,100,5,,0,0,Transaction ran out of gas,,0,,,,,,
+viewsize,100,Dany,4,100,5,,0,0,,160816,1,0,0,0,0,160816,0
