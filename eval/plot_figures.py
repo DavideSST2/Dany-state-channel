@@ -14,7 +14,7 @@ import matplotlib.ticker  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(HERE, "results")
-OUT = sys.argv[1] if len(sys.argv) > 1 else RESULTS
+OUT = next((a for a in sys.argv[1:] if not a.startswith("--")), RESULTS)
 os.makedirs(OUT, exist_ok=True)
 
 ODFS_COLOR = "#e8692f"
@@ -152,5 +152,6 @@ def capacity():
 comparison("grief", "sweep-comparison-grief.png")
 comparison("crash", "sweep-comparison-crash.png")
 viewsize()
-capacity()
+if "--capacity" in sys.argv:  # the paper reports these results as a table (Table 9)
+    capacity()
 print("figures written to", OUT)
