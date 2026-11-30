@@ -61,6 +61,34 @@ def comparison(kind, fname):
     handles, lbls = ax.get_legend_handles_labels()
     order = [i for i, x in enumerate(lbls) if x.startswith("ODFS")] + [i for i, x in enumerate(lbls) if not x.startswith("ODFS")]
     ax.legend([handles[i] for i in order], [lbls[i] for i in order], loc="center left", bbox_to_anchor=(1.01, 0.5), frameon=False)
+    if kind == "crash":
+        # The matched every-run ODFS curve and the every-run Dany curve nearly coincide on the
+        # symlog axis; a side panel with a linear zoom on the last runs makes the 1.2% gap readable.
+        ax.get_legend().remove()
+        fig.set_size_inches(11.5, 5.6)
+        pos = ax.get_position()
+        zx = fig.add_axes([0.70, 0.30, 0.27, 0.62])
+        ax.set_position([0.08, 0.30, 0.55, 0.62])
+        zoom = [
+            ("OFDS", ODFS_COLOR, "-", 2.6, 6),
+            ("Dany (1 crash / window)", DANY_RAMP[-1], "-", 2.2, 6),
+            ("OFDS (1 crash / window)", ODFS_MATCHED_COLOR, "--", 2.2, -20),
+        ]
+        for name, color, ls, lw, dy in zoom:
+            pts = [(x, y / 1e6) for x, y in series[name] if x >= 80]
+            xs, ys = zip(*pts)
+            zx.plot(xs, ys, color=color, ls=ls, lw=lw)
+            zx.annotate(f"{ys[-1]:.1f}M", (xs[-1], ys[-1]), xytext=(-4, dy), textcoords="offset points",
+                        fontsize=9, color=color, ha="right")
+        zx.set_xlim(80, 100)
+        zx.set_xlabel("Run")
+        zx.set_ylabel("Cumulative gas used (M, linear)")
+        zx.set_title("Zoom: runs 80-100", fontsize=11)
+        fig.legend([handles[i] for i in order], [lbls[i] for i in order], loc="lower center", ncol=3,
+                   frameon=False, fontsize=10.5, bbox_to_anchor=(0.5, 0.0))
+        fig.savefig(os.path.join(OUT, fname), dpi=250)
+        plt.close(fig)
+        return
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, fname), dpi=250)
     plt.close(fig)
