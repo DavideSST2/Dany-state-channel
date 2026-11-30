@@ -1,0 +1,165 @@
+<svg viewBox="0 0 880 520" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="880" height="520" fill="#fcfcfb"/>
+<text x="440" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#0b0b0b">Total gas vs. view size, single dispute at run 2 of 3</text>
+<g transform="translate(92,64)">
+<line x1="0" y1="360" x2="752" y2="360" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="364" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">0</text>
+<line x1="0" y1="240" x2="752" y2="240" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="244" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">50M</text>
+<line x1="0" y1="120" x2="752" y2="120" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="124" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">100M</text>
+<line x1="0" y1="0" x2="752" y2="0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="4" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">150M</text>
+<line x1="0" y1="360" x2="752" y2="360" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="0" y1="360" x2="0" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="0" y="380" text-anchor="middle" font-size="12" fill="#898781">10</text>
+<line x1="28.923076923076923" y1="360" x2="28.923076923076923" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="28.923076923076923" y="380" text-anchor="middle" font-size="12" fill="#898781">25</text>
+<line x1="77.12820512820512" y1="360" x2="77.12820512820512" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="77.12820512820512" y="380" text-anchor="middle" font-size="12" fill="#898781">50</text>
+<line x1="173.53846153846155" y1="360" x2="173.53846153846155" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="173.53846153846155" y="380" text-anchor="middle" font-size="12" fill="#898781">100</text>
+<line x1="269.94871794871796" y1="360" x2="269.94871794871796" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="269.94871794871796" y="380" text-anchor="middle" font-size="12" fill="#898781">150</text>
+<line x1="366.35897435897436" y1="360" x2="366.35897435897436" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="366.35897435897436" y="380" text-anchor="middle" font-size="12" fill="#898781">200</text>
+<line x1="414.5641025641026" y1="360" x2="414.5641025641026" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="414.5641025641026" y="380" text-anchor="middle" font-size="12" fill="#898781">225</text>
+<line x1="462.7692307692308" y1="360" x2="462.7692307692308" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="462.7692307692308" y="380" text-anchor="middle" font-size="12" fill="#898781">250</text>
+<line x1="559.1794871794872" y1="360" x2="559.1794871794872" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="559.1794871794872" y="380" text-anchor="middle" font-size="12" fill="#898781">300</text>
+<line x1="752" y1="360" x2="752" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="752" y="380" text-anchor="middle" font-size="12" fill="#898781">400</text>
+<text x="376" y="412" text-anchor="middle" font-size="13" fill="#52514e">Messages per run</text>
+<text x="-180" y="-68" transform="rotate(-90)" text-anchor="middle" font-size="13" fill="#52514e">Total gas used</text>
+<path d="M 0 347.4057816 L 0 340.0389576 L 28.923076923076923 332.5322088 L 28.923076923076923 317.1323088 L 77.12820512820512 307.7361648 L 77.12820512820512 278.9419608 L 173.53846153846155 258.1054488 L 173.53846153846155 202.4871768 L 269.94871794871796 208.4295624 L 269.94871794871796 125.94679440000002 L 366.35897435897436 158.70413040000003 L 366.35897435897436 49.31147040000002" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="347.4057816" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="0" cy="340.0389576" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="332.5322088" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="317.1323088" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="307.7361648" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="278.9419608" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="258.1054488" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="202.4871768" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="208.4295624" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="125.94679440000002" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="158.70413040000003" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="49.31147040000002" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<path d="M 0 346.91466 L 0 339.547836 L 28.923076923076923 331.505616 L 28.923076923076923 316.10571600000003 L 77.12820512820512 305.8165704 L 77.12820512820512 277.0223664 L 173.53846153846155 254.3975256 L 173.53846153846155 198.7792536 L 269.94871794871796 202.9307592 L 269.94871794871796 120.44799119999999 L 366.35897435897436 151.4112672 L 366.35897435897436 42.01860720000002" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="346.91466" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="0" cy="339.547836" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="331.505616" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="316.10571600000003" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="305.8165704" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="277.0223664" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="254.3975256" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="198.7792536" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="202.9307592" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="120.44799119999999" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="151.4112672" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="42.01860720000002" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<path d="M 0 355.1803272 L 0 350.8284072 L 28.923076923076923 350.5779 L 28.923076923076923 343.5452496 L 77.12820512820512 342.9042456 L 77.12820512820512 331.4011992 L 173.53846153846155 327.5460216 L 173.53846153846155 307.0903344 L 269.94871794871796 312.1739256 L 269.94871794871796 282.7515672 L 366.35897435897436 296.7876504 L 366.35897435897436 258.38376" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="355.1803272" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="0" cy="350.8284072" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="350.5779" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="343.5452496" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="342.9042456" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="331.4011992" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="327.5460216" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="307.0903344" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="312.1739256" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="282.7515672" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="296.7876504" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="258.38376" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<path d="M 0 356.8557672 L 0 356.4501264 L 28.923076923076923 353.9508408 L 28.923076923076923 353.5450992 L 77.12820512820512 349.1083536 L 77.12820512820512 348.702288 L 173.53846153846155 339.419484 L 173.53846153846155 339.0130536 L 269.94871794871796 329.725224 L 269.94871794871796 329.3184288 L 366.35897435897436 320.0254896 L 366.35897435897436 319.618332" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="356.8557672" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="0" cy="356.4501264" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="353.9508408" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="28.923076923076923" cy="353.5450992" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="349.1083536" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="77.12820512820512" cy="348.702288" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="339.419484" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="173.53846153846155" cy="339.0130536" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="329.725224" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="269.94871794871796" cy="329.3184288" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="320.0254896" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="366.35897435897436" cy="319.618332" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="414.5641025641026" y1="0" x2="414.5641025641026" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="414.5641025641026" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="462.7692307692308" y1="0" x2="462.7692307692308" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="462.7692307692308" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="559.1794871794872" y1="0" x2="559.1794871794872" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="559.1794871794872" y="16" text-anchor="middle" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
+<circle cx="372.35897435897436" cy="44.01860720000002" r="3" fill="#2a78d6"/><text x="382.35897435897436" y="47.01860720000002" text-anchor="start" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">129M</text>
+<circle cx="372.35897435897436" cy="31.01860720000002" r="3" fill="#2a78d6"/><text x="382.35897435897436" y="34.01860720000002" text-anchor="start" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">132M</text>
+<circle cx="372.35897435897436" cy="247.38376" r="3" fill="#eb6834"/><text x="382.35897435897436" y="250.38376" text-anchor="start" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">42M</text>
+<circle cx="372.35897435897436" cy="308.618332" r="3" fill="#eb6834"/><text x="382.35897435897436" y="311.618332" text-anchor="start" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">17M</text>
+</g>
+<line x1="92" y1="496" x2="114" y2="496" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<text x="120" y="500" font-size="12" fill="#52514e">OFDS (crash)</text>
+<line x1="226" y1="496" x2="248" y2="496" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7,5" stroke-linecap="round"/>
+<text x="254" y="500" font-size="12" fill="#52514e">OFDS (grief)</text>
+<line x1="360" y1="496" x2="382" y2="496" stroke="#eb6834" stroke-width="2" stroke-linecap="round"/>
+<text x="388" y="500" font-size="12" fill="#52514e">Dany (crash)</text>
+<line x1="494" y1="496" x2="516" y2="496" stroke="#eb6834" stroke-width="2" stroke-dasharray="7,5" stroke-linecap="round"/>
+<text x="522" y="500" font-size="12" fill="#52514e">Dany (grief)</text>
+</svg>

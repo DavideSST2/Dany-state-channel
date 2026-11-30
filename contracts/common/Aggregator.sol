@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.24;
 
-import {SensorMessage} from "./Types.sol";
+import {SensorMessage, StoredMessage} from "./Types.sol";
 
 /// The concrete state machine SM = (S, 2^M, f, s_0, S_F) shared by both protocols.
 ///
@@ -9,16 +9,17 @@ import {SensorMessage} from "./Types.sol";
 /// f(W, prevState) = prevState + sum(value in W), applied to the deduplicated set W.
 /// S_F = S: every reachable value counts as final, so "state[t] in S_F" holds trivially.
 library Aggregator {
-    function applyF(SensorMessage[] memory messages, int256 prevState) internal pure returns (int256 newState) {
+    function applyF(StoredMessage[] storage messages, int256 prevState) internal view returns (int256 newState) {
         newState = prevState;
-        for (uint256 i = 0; i < messages.length; i++) {
-            newState += messages[i].value;
+        uint256 len = messages.length;
+        for (uint256 i = 0; i < len; i++) {
+            newState += int256(messages[i].value);
         }
     }
 
-    /// Identifies a sensor reading instance for set-membership/deduplication purposes.
-    /// Two messages with the same (sensor, value, timestamp) are the same reading.
-    function digest(SensorMessage memory m) internal pure returns (bytes32) {
-        return keccak256(abi.encode(m.sensor, m.value, m.timestamp));
+    /// Authenticated identifier of a reading, used for deduplication: (device, sequence).
+    /// Injective packing of (160-bit address, 64-bit sequence) into one word; no hashing needed.
+    function id(address sensor, uint64 sequence) internal pure returns (uint256) {
+        return (uint256(uint160(sensor)) << 64) | uint256(sequence);
     }
 }

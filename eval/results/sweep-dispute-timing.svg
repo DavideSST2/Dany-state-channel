@@ -4,16 +4,14 @@
 <g transform="translate(92,64)">
 <line x1="0" y1="360" x2="752" y2="360" stroke="#e1e0d9" stroke-width="1"/>
 <text x="-10" y="364" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">0</text>
-<line x1="0" y1="288" x2="752" y2="288" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="292" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">2.0M</text>
-<line x1="0" y1="216" x2="752" y2="216" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="220" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">4.0M</text>
-<line x1="0" y1="144" x2="752" y2="144" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="148" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">6.0M</text>
-<line x1="0" y1="72" x2="752" y2="72" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="76" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">8.0M</text>
+<line x1="0" y1="270" x2="752" y2="270" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="274" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">2.0M</text>
+<line x1="0" y1="180" x2="752" y2="180" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="184" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">4.0M</text>
+<line x1="0" y1="90" x2="752" y2="90" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="94" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">6.0M</text>
 <line x1="0" y1="0" x2="752" y2="0" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="4" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">10M</text>
+<text x="-10" y="4" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">8.0M</text>
 <line x1="0" y1="360" x2="752" y2="360" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="0" y1="360" x2="0" y2="365" stroke="#c3c2b7" stroke-width="1"/>
 <text x="0" y="380" text-anchor="middle" font-size="12" fill="#898781">1</text>
@@ -23,26 +21,26 @@
 <text x="752" y="380" text-anchor="middle" font-size="12" fill="#898781">5</text>
 <text x="376" y="412" text-anchor="middle" font-size="13" fill="#52514e">Round the dispute occurs at</text>
 <text x="-180" y="-68" transform="rotate(-90)" text-anchor="middle" font-size="13" fill="#52514e">Total gas used</text>
-<path d="M 0 41.839560000000006 L 376 41.839991999999995 L 752 41.839991999999995" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="0" cy="41.839560000000006" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="376" cy="41.839991999999995" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="752" cy="41.839991999999995" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<path d="M 0 37.533816 L 376 37.533816 L 752 37.533816" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="0" cy="37.533816" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="376" cy="37.533816" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="752" cy="37.533816" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<path d="M 0 295.926336 L 376 281.98839599999997 L 752 288.594108" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="0" cy="295.926336" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="376" cy="281.98839599999997" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="752" cy="288.594108" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<path d="M 0 309.223836 L 376 305.86356 L 752 312.465384" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="0" cy="309.223836" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="376" cy="305.86356" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="752" cy="312.465384" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="746" cy="39.533816" r="3" fill="#2a78d6"/><text x="736" y="42.533816" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">8.8M</text>
-<circle cx="746" cy="26.533816" r="3" fill="#2a78d6"/><text x="736" y="29.533816" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">9.0M</text>
-<circle cx="746" cy="277.594108" r="3" fill="#eb6834"/><text x="736" y="280.594108" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">2.0M</text>
-<circle cx="746" cy="301.465384" r="3" fill="#eb6834"/><text x="736" y="304.465384" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">1.3M</text>
+<path d="M 0 88.01073000000002 L 376 88.01127000000002 L 752 88.00965000000002" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="88.01073000000002" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="88.01127000000002" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="88.00965000000002" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 82.14929999999998 L 376 82.14929999999998 L 752 82.14929999999998" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="82.14929999999998" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="82.14929999999998" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="82.14929999999998" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 304.456725 L 376 287.467695 L 752 294.766515" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="304.456725" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="287.467695" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="294.766515" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 321.793605 L 376 317.679255 L 752 325.060335" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="7,5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="321.793605" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="376" cy="317.679255" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="325.060335" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="746" cy="84.14929999999998" r="3" fill="#2a78d6"/><text x="736" y="87.14929999999998" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">6.0M</text>
+<circle cx="746" cy="71.14929999999998" r="3" fill="#2a78d6"/><text x="736" y="74.14929999999998" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">6.2M</text>
+<circle cx="746" cy="283.766515" r="3" fill="#eb6834"/><text x="736" y="286.766515" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">1.4M</text>
+<circle cx="746" cy="314.060335" r="3" fill="#eb6834"/><text x="736" y="317.060335" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">776K</text>
 </g>
 <line x1="92" y1="496" x2="114" y2="496" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
 <text x="120" y="500" font-size="12" fill="#52514e">OFDS (crash)</text>

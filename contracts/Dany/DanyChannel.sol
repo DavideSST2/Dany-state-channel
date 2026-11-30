@@ -7,27 +7,35 @@ import {WindowedChannel} from "../common/WindowedChannel.sol";
 import {SensorMessage, ProofOfParticipation, AgreementProof} from "../common/Types.sol";
 import {Aggregator} from "../common/Aggregator.sol";
 
-/// SC(D, P, SM, t): the Dany state-channel construction (see README.md).
+/// Durations of the Dany schedule (paper, Section 4.1): L = w_c + w_o + w_d + w_p + w_r.
+struct DanySchedule {
+    uint256 collection; // w_c
+    uint256 offchain; // w_o: post-collection off-chain processing (grace, VIEW and PP exchange)
+    uint256 dispute; // w_d
+    uint256 proof; // w_p
+    uint256 reserve; // w_r: resolution reserve
+}
+
+/// SC(D, P, SM, t, Chid, schedule): the Dany adjudication contract of the paper (Figures 4-5).
+/// Chid = (block.chainid, address(this)) is bound into every proof-piece signature.
 contract DanyChannel is WindowedChannel {
+    uint256 public immutable offchainDuration;
     uint256 public immutable disputeDuration;
     uint256 public immutable proofDuration;
+    uint256 public immutable reserveDuration;
 
-    mapping(uint256 => int256) private _state; // state decided by the blockchain
-    mapping(uint256 => bool) public decided; // TRUE if round i's state has been decided
-    mapping(uint256 => bool) public dispute; // TRUE if a dispute has been opened for round i
+    mapping(uint256 => int256) private _state; // state[i]
+    mapping(uint256 => bool) public decided; // decided[i]
+    mapping(uint256 => bool) public dispute; // dispute[i]
+    mapping(uint256 => bool) public certified; // certified[i]
 
-    mapping(uint256 => int256) private _previousState; // s_{i-1} used to resolve round i
-    mapping(uint256 => bool) private _hasPreviousState; // tracks whether previousState[i] is set
+    mapping(uint256 => int256) private _previousState; // previousState[i] = s_{i-1}
+    mapping(uint256 => bool) private _hasPreviousState; // previousState[i] != ⊥
 
-    // certificate[i], if any: the proof submitted for round i via prove(), kept purely as a
-    // queryable record of how the round was decided. resolve() never reads it -- it always
-    // recomputes from view[i]/previousState[i] -- since prove() already sets decided[i] = true in
-    // the same call that sets a certificate, so resolve() (which requires decided[i] == false)
-    // could never actually see one. Callers (e.g. an off-chain process reconciling its own proof
-    // against the on-chain outcome) use certificateOf(i) to tell whether a round's decided state
-    // came from prove() or from resolve()'s fallback.
-    mapping(uint256 => bool) private _hasCertificate;
-    mapping(uint256 => int256) private _certificateState;
+    /// submitted[i] as a bitmap over 1-based participant indices.
+    mapping(uint256 => uint256) private _submitted;
+
+    bytes32 private constant PP_TAG = keccak256("PP");
 
     constructor(
         address[] memory _sensors,
@@ -35,43 +43,29 @@ contract DanyChannel is WindowedChannel {
         uint256 _t,
         int256 _s0,
         uint256 _genesisTime,
-        uint256 _collectionDuration,
-        uint256 _disputeDuration,
-        uint256 _proofDuration
-    )
-        WindowedChannel(
-            _sensors,
-            _requireBitmapCapacity(_participants),
-            _t,
-            _s0,
-            _genesisTime,
-            _collectionDuration
-        )
-    {
-        require(_disputeDuration > 0, "dispute window must be positive");
-        require(_proofDuration > 0, "proof window must be positive");
-        disputeDuration = _disputeDuration;
-        proofDuration = _proofDuration;
-    }
-
-    // Checked as part of evaluating the WindowedChannel(...) constructor arguments above -- i.e.
-    // before its per-participant storage-writing loop runs -- so an oversized participant set is
-    // rejected cheaply instead of only after paying for (and possibly running out of gas during)
-    // that loop. isValidProof's duplicate-signer check packs participant membership into a
-    // uint256 bitmap, which only has 256 bits to work with.
-    function _requireBitmapCapacity(address[] memory p) private pure returns (address[] memory) {
-        require(p.length <= 256, "too many participants for bitmap dedup in isValidProof");
-        return p;
+        DanySchedule memory _schedule,
+        uint256 _maxViewSize
+    ) WindowedChannel(_sensors, _participants, _t, _s0, _genesisTime, _schedule.collection, _maxViewSize) {
+        require(_schedule.offchain > 0, "w_o must be positive");
+        require(_schedule.dispute > 0, "dispute window must be positive");
+        require(_schedule.proof > 0, "proof window must be positive");
+        require(_schedule.reserve > 0, "resolution reserve must be positive");
+        offchainDuration = _schedule.offchain;
+        disputeDuration = _schedule.dispute;
+        proofDuration = _schedule.proof;
+        reserveDuration = _schedule.reserve;
     }
 
     function roundDuration() public view override returns (uint256) {
-        return collectionDuration + disputeDuration + proofDuration;
+        return collectionDuration + offchainDuration + disputeDuration + proofDuration + reserveDuration;
     }
 
+    /// T_i^disp = a_i + w_c + w_o.
     function disputeWindowStart(uint256 i) public view returns (uint256) {
-        return collectionWindowEnd(i);
+        return collectionWindowEnd(i) + offchainDuration;
     }
 
+    /// T_i^proof = T_i^disp + w_d (end of the half-open DisputeWindow(i)).
     function disputeWindowEnd(uint256 i) public view returns (uint256) {
         return disputeWindowStart(i) + disputeDuration;
     }
@@ -80,45 +74,53 @@ contract DanyChannel is WindowedChannel {
         return disputeWindowEnd(i);
     }
 
+    /// T_i^res = T_i^proof + w_p (end of the half-open ProofWindow(i)).
     function proofWindowEnd(uint256 i) public view returns (uint256) {
         return proofWindowStart(i) + proofDuration;
     }
 
-    // ---- query methods ----
+    // ---- public queries ----
 
     function disputeOpened(uint256 i) external view returns (bool) {
         return dispute[i];
     }
 
-    /// Returns state[i]. Callers must check decided(i) first (see OFDSChannel.getState).
+    /// Returns state[i]. Callers must check decided(i) first.
     function getState(uint256 i) external view returns (int256) {
         return _state[i];
     }
 
-    /// certificate[i]: whether prove() has been called for round i, and if so with what state.
-    /// Lets an off-chain process tell, once decided(i) is true, whether that happened via its own
-    /// (or anyone's) submitted proof or via resolve()'s view-recomputation fallback.
-    function certificateOf(uint256 i) external view returns (bool hasCertificate, int256 state) {
-        return (_hasCertificate[i], _certificateState[i]);
+    /// <certified[i], state[i]>: the state is certified only if the flag is true.
+    function certificateOf(uint256 i) external view returns (bool, int256) {
+        return (certified[i], _state[i]);
     }
 
-    // ---- ValidProof ----
+    function hasSubmitted(uint256 i, address p) external view returns (bool) {
+        uint256 idx1 = participantIndex1[p];
+        return idx1 != 0 && (_submitted[i] & (1 << (idx1 - 1))) != 0;
+    }
 
-    /// ValidProof(proof, i): ppSet must carry exactly one correctly-signed PP message from every
-    /// participant in P, all for round i, all agreeing on the same view hash and on h(state).
+    /// Digest signed by a participant for <PP, Chid, i, h_W, h_s>.
+    function ppDigest(uint256 round, bytes32 viewHash, bytes32 stateHash) public view returns (bytes32) {
+        return MessageHashUtils.toEthSignedMessageHash(
+            keccak256(abi.encode(PP_TAG, block.chainid, address(this), round, viewHash, stateHash))
+        );
+    }
+
+    // ---- ValidProof (Figure 5) ----
+
+    /// ppSet must carry exactly one correctly signed proof-piece from every participant in P, all
+    /// with tag PP, domain Chid, run i, a common view hash and the hash of the supplied state.
     function isValidProof(AgreementProof calldata proof, uint256 i) public view returns (bool) {
         uint256 n = participants.length;
         if (proof.ppSet.length != n) return false;
 
-        // Each participant has a fixed 1-based index (<= 256, enforced at construction), so
-        // "registered and not already seen in this ppSet" is a single bit-test against a local
-        // bitmap instead of an O(n^2) pairwise address comparison.
         uint256 seen = 0;
         for (uint256 a = 0; a < n; a++) {
             uint256 idx1 = participantIndex1[proof.ppSet[a].participant];
             if (idx1 == 0) return false; // not a registered participant
             uint256 bit = 1 << (idx1 - 1);
-            if (seen & bit != 0) return false; // this participant already appeared in ppSet
+            if (seen & bit != 0) return false; // signer already appeared in ppSet
             seen |= bit;
         }
 
@@ -131,80 +133,89 @@ contract DanyChannel is WindowedChannel {
             if (pp.stateHash != stateHash) return false;
             if (pp.viewHash != sharedViewHash) return false;
 
-            bytes32 digest = MessageHashUtils.toEthSignedMessageHash(
-                keccak256(abi.encode(address(this), "PP", pp.round, pp.viewHash, pp.stateHash))
-            );
-            (address recovered, ECDSA.RecoverError err, ) = ECDSA.tryRecover(digest, pp.signature);
+            (address recovered, ECDSA.RecoverError err, ) =
+                ECDSA.tryRecover(ppDigest(pp.round, pp.viewHash, pp.stateHash), pp.signature);
             if (err != ECDSA.RecoverError.NoError || recovered != pp.participant) return false;
         }
         return true;
     }
 
-    // ---- main methods ----
+    // ---- internal helpers (Figure 5) ----
 
-    function openDispute(SensorMessage[] calldata W, uint256 i) external {
+    /// CheckContribution(W, i): registered caller, no earlier accepted contribution by that caller
+    /// in run i, undecided in-range run, t_now in DisputeWindow(i), ValidView(W, i).
+    function _checkContribution(SensorMessage[] calldata W, uint256 i) private view returns (uint256 bit) {
         require(i >= 1 && i <= t, "round out of range");
-        require(block.timestamp >= disputeWindowStart(i) && block.timestamp <= disputeWindowEnd(i), "not in dispute window");
+        uint256 idx1 = participantIndex1[msg.sender];
+        require(idx1 != 0, "not a participant");
+        bit = 1 << (idx1 - 1);
+        require(_submitted[i] & bit == 0, "already contributed to this dispute");
         require(!decided[i], "round already decided");
-        require(i == 1 || decided[i - 1], "previous round not decided");
+        require(block.timestamp >= disputeWindowStart(i) && block.timestamp < disputeWindowEnd(i), "not in dispute window");
         require(isValidView(W, i), "invalid view");
+    }
 
-        int256 computedPrevState = (i == 1) ? s0 : _state[i - 1];
-        if (!_hasPreviousState[i]) {
-            _previousState[i] = computedPrevState;
-            _hasPreviousState[i] = true;
+    /// BindPrevious(i, s).
+    function _bindPrevious(uint256 i, int256 s) private {
+        if (_hasPreviousState[i]) {
+            require(_previousState[i] == s, "previousState mismatch");
         } else {
-            require(_previousState[i] == computedPrevState, "previousState mismatch");
+            _previousState[i] = s;
+            _hasPreviousState[i] = true;
         }
+    }
 
+    /// RecordContribution(W, i).
+    function _recordContribution(SensorMessage[] calldata W, uint256 i, uint256 bit) private {
         _mergeView(i, W);
+        _submitted[i] |= bit;
         dispute[i] = true;
     }
 
-    function openDisputeWithProof(SensorMessage[] calldata W, AgreementProof calldata previousProof, uint256 i) external {
-        require(i >= 2 && i <= t, "round out of range or has no previous proof: use openDispute for round 1");
-        require(block.timestamp >= disputeWindowStart(i) && block.timestamp <= disputeWindowEnd(i), "not in dispute window");
-        require(!decided[i], "round already decided");
-        // Round i-1 must still be undecided: otherwise state[i-1] is already the authoritative
-        // value and this call would be bootstrapping previousState[i] from a proof that may be
-        // stale (e.g. if round i-1's dispute fallback in resolve() ended up settling on a
-        // different value than the unanimous proof would have).
-        require(!decided[i - 1], "previous round already decided: use openDispute");
-        require(isValidView(W, i), "invalid view");
+    // ---- externally callable methods (Figure 4) ----
+
+    /// openDispute(W, i): predecessor already known on-chain (i = 1 or state[i-1] decided).
+    function openDispute(SensorMessage[] calldata W, uint256 i) external {
+        uint256 bit = _checkContribution(W, i);
+        require(i == 1 || decided[i - 1], "previous round not decided: use openDisputeWithProof");
+        _bindPrevious(i, i == 1 ? s0 : _state[i - 1]);
+        _recordContribution(W, i, bit);
+    }
+
+    /// openDispute(W, previousProof, i): predecessor still off-chain; certified by previousProof.
+    function openDisputeWithProof(SensorMessage[] calldata W, AgreementProof calldata previousProof, uint256 i)
+        external
+    {
+        uint256 bit = _checkContribution(W, i);
+        require(i > 1 && !decided[i - 1], "previous round decided: use openDispute");
         require(isValidProof(previousProof, i - 1), "invalid previous proof");
-
-        if (!_hasPreviousState[i]) {
-            _previousState[i] = previousProof.state;
-            _hasPreviousState[i] = true;
-        } else {
-            require(_previousState[i] == previousProof.state, "previousState mismatch");
-        }
-
-        _mergeView(i, W);
-        dispute[i] = true;
+        _bindPrevious(i, previousProof.state);
+        _recordContribution(W, i, bit);
     }
 
+    /// prove(proof, i): accepted only in ProofWindow(i), for an undecided run that is either the
+    /// final run or has an open dispute.
     function prove(AgreementProof calldata proof, uint256 i) external {
         require(i >= 1 && i <= t, "round out of range");
-        require(block.timestamp >= proofWindowStart(i) && block.timestamp <= proofWindowEnd(i), "not in proof window");
+        require(block.timestamp >= proofWindowStart(i) && block.timestamp < proofWindowEnd(i), "not in proof window");
         require(!decided[i], "round already decided");
+        require(i == t || dispute[i], "prove only for the final run or a disputed run");
         require(isValidProof(proof, i), "invalid proof");
 
-        _hasCertificate[i] = true;
-        _certificateState[i] = proof.state;
+        certified[i] = true;
         _state[i] = proof.state;
         decided[i] = true;
     }
 
+    /// resolve(i): callable by anyone once ProofWindow(i) has ended (t_now >= T_i^res).
     function resolve(uint256 i) external {
         require(i >= 1 && i <= t, "round out of range");
-        require(block.timestamp > proofWindowEnd(i), "proof window not over yet");
+        require(block.timestamp >= proofWindowEnd(i), "proof window not over yet");
         require(!decided[i], "round already decided");
-        require(dispute[i], "no dispute was opened and no proof was submitted");
+        require(dispute[i], "no dispute was opened");
         require(_hasPreviousState[i], "previous state unknown");
 
-        SensorMessage[] memory w = _view[i];
-        _state[i] = Aggregator.applyF(w, _previousState[i]);
+        _state[i] = Aggregator.applyF(_view[i], _previousState[i]);
         decided[i] = true;
     }
 }

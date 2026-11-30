@@ -14,6 +14,12 @@ function gasByMethod(report: RunReport): Record<TxMethod, bigint> {
   return totals;
 }
 
+function maxTx(report: RunReport): { maxTxGas: string; maxTxMethod: string } {
+  let best: { gas: bigint; method: string } = { gas: 0n, method: "" };
+  for (const e of report.txLog) if (e.gasUsed > best.gas) best = { gas: e.gasUsed, method: e.method };
+  return { maxTxGas: best.gas.toString(), maxTxMethod: best.method };
+}
+
 export interface BenchmarkRow {
   sweep: string;
   paramLabel: string; // human-readable value of the swept parameter (x-axis label for a graph)
@@ -36,6 +42,10 @@ export interface BenchmarkRow {
   gas_openDisputeWithProof: string;
   gas_prove: string;
   gas_resolve: string;
+  // Largest single transaction in the run, and its method: the quantity that must stay below the
+  // per-transaction gas limit (2^24 under EIP-7825) for the run to be executable at all.
+  maxTxGas: string;
+  maxTxMethod: string;
 }
 
 function describeDispute(disputes?: DisputeSpec[]): { kind: string; count: number; round: number } {
@@ -77,6 +87,8 @@ function toRow(
       gas_openDisputeWithProof: "",
       gas_prove: "",
       gas_resolve: "",
+      maxTxGas: "",
+      maxTxMethod: "",
     };
   }
   const gas = gasByMethod(outcome);
@@ -91,6 +103,7 @@ function toRow(
     gas_openDisputeWithProof: gas.openDisputeWithProof.toString(),
     gas_prove: gas.prove.toString(),
     gas_resolve: gas.resolve.toString(),
+    ...maxTx(outcome),
   };
 }
 

@@ -4,10 +4,16 @@ import { time } from "@nomicfoundation/hardhat-network-helpers";
 import { OFDSChannel, DanyChannel } from "../../typechain-types";
 
 export const DEFAULT_S0 = 0n;
-export const COLLECTION_DURATION = 100;
-export const SUBMISSION_GRACE_DURATION = 50;
-export const DISPUTE_DURATION = 50;
-export const PROOF_DURATION = 50;
+// Simulated schedule (seconds of simulated block time). These are controlled-benchmark values,
+// not a validated production timing configuration (see paper, Section 6.4).
+export const COLLECTION_DURATION = 100; // w_c
+export const GRACE_DURATION = 20; // g (ODFS)
+export const SUBMISSION_DURATION = 50; // w_s (ODFS)
+export const OFFCHAIN_DURATION = 60; // w_o (Dany)
+export const DISPUTE_DURATION = 50; // w_d (Dany)
+export const PROOF_DURATION = 50; // w_p (Dany)
+export const RESERVE_DURATION = 30; // w_r (both)
+export const DEFAULT_MAX_VIEW_SIZE = 4096; // w_max
 export const GENESIS_BUFFER = 20;
 
 export function makeSensors(n: number): Wallet[] {
@@ -46,7 +52,10 @@ export async function deployOFDS(params: {
   t: number;
   s0?: bigint;
   collectionDuration?: number;
-  submissionGraceDuration?: number;
+  graceDuration?: number;
+  submissionDuration?: number;
+  reserveDuration?: number;
+  maxViewSize?: number;
   genesisTime?: number;
 }): Promise<OFDSSetup> {
   const sensors = makeSensors(params.numSensors);
@@ -61,7 +70,10 @@ export async function deployOFDS(params: {
     params.s0 ?? DEFAULT_S0,
     genesisTime,
     params.collectionDuration ?? COLLECTION_DURATION,
-    params.submissionGraceDuration ?? SUBMISSION_GRACE_DURATION
+    params.graceDuration ?? GRACE_DURATION,
+    params.submissionDuration ?? SUBMISSION_DURATION,
+    params.reserveDuration ?? RESERVE_DURATION,
+    params.maxViewSize ?? DEFAULT_MAX_VIEW_SIZE
   );
   await channel.waitForDeployment();
 
@@ -82,8 +94,11 @@ export async function deployDany(params: {
   t: number;
   s0?: bigint;
   collectionDuration?: number;
+  offchainDuration?: number;
   disputeDuration?: number;
   proofDuration?: number;
+  reserveDuration?: number;
+  maxViewSize?: number;
   genesisTime?: number;
 }): Promise<DanySetup> {
   const sensors = makeSensors(params.numSensors);
@@ -97,9 +112,14 @@ export async function deployDany(params: {
     params.t,
     params.s0 ?? DEFAULT_S0,
     genesisTime,
-    params.collectionDuration ?? COLLECTION_DURATION,
-    params.disputeDuration ?? DISPUTE_DURATION,
-    params.proofDuration ?? PROOF_DURATION
+    {
+      collection: params.collectionDuration ?? COLLECTION_DURATION,
+      offchain: params.offchainDuration ?? OFFCHAIN_DURATION,
+      dispute: params.disputeDuration ?? DISPUTE_DURATION,
+      proof: params.proofDuration ?? PROOF_DURATION,
+      reserve: params.reserveDuration ?? RESERVE_DURATION,
+    },
+    params.maxViewSize ?? DEFAULT_MAX_VIEW_SIZE
   );
   await channel.waitForDeployment();
 

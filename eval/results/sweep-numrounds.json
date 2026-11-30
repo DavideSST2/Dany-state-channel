@@ -10,14 +10,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "1548566",
+    "totalGasUsed": "970780",
     "txCount": 5,
-    "gas_submitView": "1399746",
-    "gas_finalize": "148820",
+    "gas_submitView": "888979",
+    "gas_finalize": "81801",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498217",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -30,14 +32,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160864",
+    "totalGasUsed": "139241",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160864",
-    "gas_resolve": "0"
+    "gas_prove": "139241",
+    "gas_resolve": "0",
+    "maxTxGas": "139241",
+    "maxTxMethod": "prove"
   },
   {
     "sweep": "numrounds",
@@ -50,14 +54,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "3101751",
+    "totalGasUsed": "1946083",
     "txCount": 10,
-    "gas_submitView": "2799588",
-    "gas_finalize": "302163",
+    "gas_submitView": "1777958",
+    "gas_finalize": "168125",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498217",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -70,14 +76,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160852",
+    "totalGasUsed": "139229",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160852",
-    "gas_resolve": "0"
+    "gas_prove": "139229",
+    "gas_resolve": "0",
+    "maxTxGas": "139229",
+    "maxTxMethod": "prove"
   },
   {
     "sweep": "numrounds",
@@ -90,14 +98,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "4654888",
+    "totalGasUsed": "2921434",
     "txCount": 15,
-    "gas_submitView": "4199382",
-    "gas_finalize": "455506",
+    "gas_submitView": "2666985",
+    "gas_finalize": "254449",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498229",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -110,14 +120,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160852",
+    "totalGasUsed": "139253",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160852",
-    "gas_resolve": "0"
+    "gas_prove": "139253",
+    "gas_resolve": "0",
+    "maxTxGas": "139253",
+    "maxTxMethod": "prove"
   },
   {
     "sweep": "numrounds",
@@ -130,14 +142,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "7761210",
+    "totalGasUsed": "4871944",
     "txCount": 25,
-    "gas_submitView": "6999018",
-    "gas_finalize": "762192",
+    "gas_submitView": "4444847",
+    "gas_finalize": "427097",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498229",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -150,14 +164,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160852",
+    "totalGasUsed": "139265",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160852",
-    "gas_resolve": "0"
+    "gas_prove": "139265",
+    "gas_resolve": "0",
+    "maxTxGas": "139265",
+    "maxTxMethod": "prove"
   },
   {
     "sweep": "numrounds",
@@ -170,14 +186,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "12420669",
+    "totalGasUsed": "7797805",
     "txCount": 40,
-    "gas_submitView": "11198448",
-    "gas_finalize": "1222221",
+    "gas_submitView": "7111736",
+    "gas_finalize": "686069",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498229",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -190,14 +208,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160864",
+    "totalGasUsed": "139253",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160864",
-    "gas_resolve": "0"
+    "gas_prove": "139253",
+    "gas_resolve": "0",
+    "maxTxGas": "139253",
+    "maxTxMethod": "prove"
   },
   {
     "sweep": "numrounds",
@@ -210,14 +230,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "18633409",
+    "totalGasUsed": "11699065",
     "txCount": 60,
-    "gas_submitView": "16797816",
-    "gas_finalize": "1835593",
+    "gas_submitView": "10667700",
+    "gas_finalize": "1031365",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498229",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -230,14 +252,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160852",
+    "totalGasUsed": "139241",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160852",
-    "gas_resolve": "0"
+    "gas_prove": "139241",
+    "gas_resolve": "0",
+    "maxTxGas": "139241",
+    "maxTxMethod": "prove"
   },
   {
     "sweep": "numrounds",
@@ -250,14 +274,16 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "31058937",
+    "totalGasUsed": "19502065",
     "txCount": 100,
-    "gas_submitView": "27996600",
-    "gas_finalize": "3062337",
+    "gas_submitView": "17780108",
+    "gas_finalize": "1721957",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
     "gas_prove": "0",
-    "gas_resolve": "0"
+    "gas_resolve": "0",
+    "maxTxGas": "498265",
+    "maxTxMethod": "submitView"
   },
   {
     "sweep": "numrounds",
@@ -270,13 +296,15 @@
     "disputeCount": 0,
     "disputeRound": 0,
     "error": "",
-    "totalGasUsed": "160876",
+    "totalGasUsed": "139265",
     "txCount": 1,
     "gas_submitView": "0",
     "gas_finalize": "0",
     "gas_openDispute": "0",
     "gas_openDisputeWithProof": "0",
-    "gas_prove": "160876",
-    "gas_resolve": "0"
+    "gas_prove": "139265",
+    "gas_resolve": "0",
+    "maxTxGas": "139265",
+    "maxTxMethod": "prove"
   }
 ]

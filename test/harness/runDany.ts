@@ -1,24 +1,12 @@
 import { deployDany } from "../support/fixtures";
 import { advanceTo } from "../support/timeHelpers";
-import { hashState, hashView, signPP, signSensorMessage } from "../support/crypto";
+import { canonical, hashState, hashView, signPP, signSensorMessage } from "../support/crypto";
 import { AgreementProofStruct, ProofOfParticipationStruct, SensorMessageStruct } from "../support/types";
-import { Scenario, RunReport, TxLogEntry, isVisible, faultOf } from "./scenario";
+import { Scenario, RunReport, TxLogEntry, isVisible, faultOf, readingSequence } from "./scenario";
 
-function dedupeKey(m: SensorMessageStruct): string {
-  return `${m.sensor}-${m.value}-${m.timestamp}`;
-}
-
+/** Set union with deduplication by (device, sequence), returned in canonical order. */
 function mergeMessages(base: SensorMessageStruct[], extra: SensorMessageStruct[]): SensorMessageStruct[] {
-  const seen = new Set(base.map(dedupeKey));
-  const out = [...base];
-  for (const m of extra) {
-    const k = dedupeKey(m);
-    if (!seen.has(k)) {
-      seen.add(k);
-      out.push(m);
-    }
-  }
-  return out;
+  return canonical([...base, ...extra]);
 }
 
 /**
@@ -80,14 +68,13 @@ export async function runDanyScenario(scenario: Scenario): Promise<RunReport> {
     }
 
     // --- DATA COLLECTION (per participant, filtered by this round's visibility) ---
+    // Every reading is signed once by its device; participants observe subsets of these messages.
+    const signed = await Promise.all(
+      round.readings.map((r, k) => signSensorMessage(sensors[r.sensorIndex], r.value, ts, readingSequence(i, k)))
+    );
     const observed: SensorMessageStruct[][] = [];
     for (const p of active) {
-      const msgs = await Promise.all(
-        round.readings
-          .filter((r) => isVisible(round, p, r.sensorIndex))
-          .map((r) => signSensorMessage(sensors[r.sensorIndex], addr, r.value, ts))
-      );
-      observed[p] = msgs;
+      observed[p] = canonical(signed.filter((_, k) => isVisible(round, p, round.readings[k].sensorIndex)));
     }
 
     // --- VIEW EXCHANGE (full gossip among active participants; a crashed one contributes nothing) ---

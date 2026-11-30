@@ -1,0 +1,434 @@
+[
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "0",
+    "gasUsed": "901581"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "1",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "2",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "3",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "4",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "finalize",
+    "participantIndex": "",
+    "gasUsed": "94276"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "0",
+    "gasUsed": "901581"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "1",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "2",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "3",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "4",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "finalize",
+    "participantIndex": "",
+    "gasUsed": "98799"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "0",
+    "gasUsed": "901581"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "1",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "2",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "3",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "4",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, no faults",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "finalize",
+    "participantIndex": "",
+    "gasUsed": "98799"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "0",
+    "gasUsed": "901581"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "1",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "2",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "3",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "submitView",
+    "participantIndex": "4",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 1,
+    "method": "finalize",
+    "participantIndex": "",
+    "gasUsed": "94276"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "1",
+    "gasUsed": "901581"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "2",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "3",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "submitView",
+    "participantIndex": "4",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 2,
+    "method": "finalize",
+    "participantIndex": "",
+    "gasUsed": "98799"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "0",
+    "gasUsed": "901581"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "1",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "2",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "3",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "submitView",
+    "participantIndex": "4",
+    "gasUsed": "204634"
+  },
+  {
+    "scenario": "ODFS, 1 crash at run 2",
+    "protocol": "OFDS",
+    "round": 3,
+    "method": "finalize",
+    "participantIndex": "",
+    "gasUsed": "98799"
+  },
+  {
+    "scenario": "Dany, no disputes",
+    "protocol": "Dany",
+    "round": 3,
+    "method": "prove",
+    "participantIndex": "0",
+    "gasUsed": "150508"
+  },
+  {
+    "scenario": "Dany, 1 grief at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "openDisputeWithProof",
+    "participantIndex": "0",
+    "gasUsed": "1006953"
+  },
+  {
+    "scenario": "Dany, 1 grief at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "prove",
+    "participantIndex": "1",
+    "gasUsed": "152636"
+  },
+  {
+    "scenario": "Dany, 1 grief at run 2",
+    "protocol": "Dany",
+    "round": 3,
+    "method": "prove",
+    "participantIndex": "0",
+    "gasUsed": "150508"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "openDisputeWithProof",
+    "participantIndex": "1",
+    "gasUsed": "1006953"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "openDisputeWithProof",
+    "participantIndex": "2",
+    "gasUsed": "249923"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "openDisputeWithProof",
+    "participantIndex": "3",
+    "gasUsed": "249923"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "openDisputeWithProof",
+    "participantIndex": "4",
+    "gasUsed": "249923"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 2",
+    "protocol": "Dany",
+    "round": 2,
+    "method": "resolve",
+    "participantIndex": "1",
+    "gasUsed": "100967"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 2",
+    "protocol": "Dany",
+    "round": 3,
+    "method": "prove",
+    "participantIndex": "0",
+    "gasUsed": "150508"
+  },
+  {
+    "scenario": "Dany, 1 grief at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "openDispute",
+    "participantIndex": "0",
+    "gasUsed": "926739"
+  },
+  {
+    "scenario": "Dany, 1 grief at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "prove",
+    "participantIndex": "1",
+    "gasUsed": "152696"
+  },
+  {
+    "scenario": "Dany, 1 grief at run 1",
+    "protocol": "Dany",
+    "round": 3,
+    "method": "prove",
+    "participantIndex": "0",
+    "gasUsed": "150508"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "openDispute",
+    "participantIndex": "1",
+    "gasUsed": "926739"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "openDispute",
+    "participantIndex": "2",
+    "gasUsed": "189618"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "openDispute",
+    "participantIndex": "3",
+    "gasUsed": "189618"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "openDispute",
+    "participantIndex": "4",
+    "gasUsed": "189618"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 1",
+    "protocol": "Dany",
+    "round": 1,
+    "method": "resolve",
+    "participantIndex": "1",
+    "gasUsed": "100967"
+  },
+  {
+    "scenario": "Dany, 1 crash at run 1",
+    "protocol": "Dany",
+    "round": 3,
+    "method": "prove",
+    "participantIndex": "0",
+    "gasUsed": "150508"
+  }
+]

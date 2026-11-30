@@ -16,6 +16,28 @@ their on-chain gas cost differs.
 - `eval/` — the gas benchmark suite: builds parametrized scenarios, runs both protocols against
   them, and writes results to `eval/results/` as CSV, JSON, and SVG charts.
 
+## Correspondence with the paper (revision 2)
+
+The contracts implement the specifications in the paper: Figure 2 (ODFS) and Figures 4-5 (Dany).
+
+- **Sensor messages** carry an authenticated identifier `(device, sequence)`. They are signed over
+  `("SENSOR", device, sequence, timestamp, value)`. Views are deduplicated by `(device, sequence)`
+  and must be in canonical order `(timestamp, device, sequence)`.
+- **`ValidView`** checks `|W| <= w_max` and the half-open collection window `[a_i, a_i + w_c)`.
+- **Proof-pieces** bind `Chid = (block.chainid, address(this))`.
+- **Dany `openDispute` / `openDisputeWithProof`** accept only registered participants, and at most
+  one contribution per participant and run.
+- **`prove`** requires `i = t` or an open dispute.
+- **Schedules:** Dany uses `L = w_c + w_o + w_d + w_p + w_r`; ODFS uses
+  `L_ODFS = w_c + g + w_s + w_r`. All windows are half-open.
+- **Accepted messages** are stored without their device signature. The signature is verified on
+  acceptance and is not needed afterwards.
+- **Gas setup:** the Hardhat network is pinned to the Osaka rules, with a 60M block gas limit and
+  a per-transaction limit of 2^24 gas (EIP-7825). A transaction above that limit fails and is
+  reported as a failed point.
+
+`python eval/plot_figures.py <dir>` renders the paper figures from `eval/results/*.csv`.
+
 ## Requirements
 
 - Node.js (18+) and npm.

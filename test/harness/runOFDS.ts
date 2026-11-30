@@ -1,7 +1,7 @@
 import { deployOFDS } from "../support/fixtures";
 import { advanceTo } from "../support/timeHelpers";
-import { signSensorMessage } from "../support/crypto";
-import { Scenario, RunReport, TxLogEntry, isVisible, faultOf } from "./scenario";
+import { canonical, signSensorMessage } from "../support/crypto";
+import { Scenario, RunReport, TxLogEntry, isVisible, faultOf, readingSequence } from "./scenario";
 
 /**
  * Drives an OFDSChannel through a Scenario: every non-crashed participant submits whatever
@@ -17,7 +17,6 @@ export async function runOFDSScenario(scenario: Scenario): Promise<RunReport> {
     t,
     s0: scenario.s0,
   });
-  const addr = await channel.getAddress();
   const txLog: TxLogEntry[] = [];
   const perRoundState: bigint[] = [];
 
@@ -28,13 +27,14 @@ export async function runOFDSScenario(scenario: Scenario): Promise<RunReport> {
     await advanceTo(windowStart);
     const ts = BigInt(windowStart + 5);
 
+    const signed = await Promise.all(
+      round.readings.map((r, k) => signSensorMessage(sensors[r.sensorIndex], r.value, ts, readingSequence(i, k)))
+    );
+    // Correct processes submit when SubmissionWindow(i) opens.
+    await advanceTo(Number(await channel.submissionWindowStart(i)));
     for (let p = 0; p < scenario.numParticipants; p++) {
       if (faultOf(round, p) === "crash") continue;
-      const observed = await Promise.all(
-        round.readings
-          .filter((r) => isVisible(round, p, r.sensorIndex))
-          .map((r) => signSensorMessage(sensors[r.sensorIndex], addr, r.value, ts))
-      );
+      const observed = canonical(signed.filter((_, k) => isVisible(round, p, round.readings[k].sensorIndex)));
       if (observed.length === 0) continue;
       const tx = await channel.connect(participants[p]).submitView(observed, i);
       const receipt = await tx.wait();
@@ -42,7 +42,7 @@ export async function runOFDSScenario(scenario: Scenario): Promise<RunReport> {
     }
 
     const deadline = Number(await channel.submissionDeadline(i));
-    await advanceTo(deadline + 1);
+    await advanceTo(deadline);
     const tx = await channel.finalize(i);
     const receipt = await tx.wait();
     txLog.push({ round: i, method: "finalize", participantIndex: null, gasUsed: receipt!.gasUsed });

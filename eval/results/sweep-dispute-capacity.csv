@@ -1,0 +1,81 @@
+sweep,paramLabel,protocol,numParticipants,viewSize,numRounds,disputeKind,disputeCount,disputeRound,error,totalGasUsed,txCount,gas_submitView,gas_finalize,gas_openDispute,gas_openDisputeWithProof,gas_prove,gas_resolve,maxTxGas,maxTxMethod
+capacity,n=5 crash v=10,OFDS,5,10,3,crash,1,2,,5247591,17,4955717,291874,0,0,0,0,901581,submitView
+capacity,n=5 crash v=10,Dany,5,10,3,crash,1,2,,2008197,6,0,0,0,1756722,150508,100967,1006953,openDisputeWithProof
+capacity,n=5 crash v=25,OFDS,5,25,3,crash,1,2,,11444913,17,11040764,404149,0,0,0,0,2111757,submitView
+capacity,n=5 crash v=25,Dany,5,25,3,crash,1,2,,3925875,6,0,0,0,3636987,150496,138392,2217291,openDisputeWithProof
+capacity,n=5 crash v=50,OFDS,5,50,3,crash,1,2,,21776598,17,21185324,591274,0,0,0,0,4129045,submitView
+capacity,n=5 crash v=50,Dany,5,50,3,crash,1,2,,7123231,6,0,0,0,6771944,150520,200767,4234970,openDisputeWithProof
+capacity,n=5 crash v=100,OFDS,5,100,3,crash,1,2,,42456063,17,41490539,965524,0,0,0,0,8165389,submitView
+capacity,n=5 crash v=100,Dany,5,100,3,crash,1,2,,13522491,6,0,0,0,13046502,150472,325517,8272059,openDisputeWithProof
+capacity,n=5 crash v=150,OFDS,5,150,3,crash,1,2,,63154349,17,61814575,1339774,0,0,0,0,12203845,submitView
+capacity,n=5 crash v=150,Dany,5,150,3,crash,1,2,,19927531,6,0,0,0,19326756,150508,450267,12311334,openDisputeWithProof
+capacity,n=5 crash v=200,OFDS,5,200,3,crash,1,2,,83873279,17,82159255,1714024,0,0,0,0,16244608,submitView
+capacity,n=5 crash v=200,Dany,5,200,3,crash,1,2,,26338479,6,0,0,0,25612990,150472,575017,16352866,openDisputeWithProof
+capacity,n=5 crash v=225,OFDS,5,225,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=225,Dany,5,225,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=250,OFDS,5,250,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=250,Dany,5,250,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=300,OFDS,5,300,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=300,Dany,5,300,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=400,OFDS,5,400,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 crash v=400,Dany,5,400,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=10,OFDS,5,10,3,grief,1,2,,5452225,18,5160351,291874,0,0,0,0,901581,submitView
+capacity,n=5 grief v=10,Dany,5,10,3,grief,1,2,,1310097,3,0,0,0,1006953,303144,0,1006953,openDisputeWithProof
+capacity,n=5 grief v=25,OFDS,5,25,3,grief,1,2,,11872660,18,11468511,404149,0,0,0,0,2111757,submitView
+capacity,n=5 grief v=25,Dany,5,25,3,grief,1,2,,2520483,3,0,0,0,2217291,303192,0,2217291,openDisputeWithProof
+capacity,n=5 grief v=50,OFDS,5,50,3,grief,1,2,,22576429,18,21985155,591274,0,0,0,0,4129045,submitView
+capacity,n=5 grief v=50,Dany,5,50,3,grief,1,2,,4538186,3,0,0,0,4234970,303216,0,4234970,openDisputeWithProof
+capacity,n=5 grief v=100,OFDS,5,100,3,grief,1,2,,44001031,18,43035507,965524,0,0,0,0,8165389,submitView
+capacity,n=5 grief v=100,Dany,5,100,3,grief,1,2,,8575215,3,0,0,0,8272059,303156,0,8272059,openDisputeWithProof
+capacity,n=5 grief v=150,OFDS,5,150,3,grief,1,2,,65445517,18,64105743,1339774,0,0,0,0,12203845,submitView
+capacity,n=5 grief v=150,Dany,5,150,3,grief,1,2,,12614490,3,0,0,0,12311334,303156,0,12311334,openDisputeWithProof
+capacity,n=5 grief v=200,OFDS,5,200,3,grief,1,2,,86911972,18,85197948,1714024,0,0,0,0,16244608,submitView
+capacity,n=5 grief v=200,Dany,5,200,3,grief,1,2,,16656046,3,0,0,0,16352866,303180,0,16352866,openDisputeWithProof
+capacity,n=5 grief v=225,OFDS,5,225,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=225,Dany,5,225,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=250,OFDS,5,250,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=250,Dany,5,250,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=300,OFDS,5,300,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=300,Dany,5,300,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=400,OFDS,5,400,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=5 grief v=400,Dany,5,400,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=10,OFDS,10,10,3,crash,1,2,,8317101,32,8025227,291874,0,0,0,0,901581,submitView
+capacity,n=10 crash v=10,Dany,10,10,3,crash,1,2,,3821497,11,0,0,0,3513666,206864,100967,1063330,openDisputeWithProof
+capacity,n=10 crash v=25,OFDS,10,25,3,crash,1,2,,17861538,32,17457389,404149,0,0,0,0,2111757,submitView
+capacity,n=10 crash v=25,Dany,10,25,3,crash,1,2,,6856146,11,0,0,0,6510950,206804,138392,2273734,openDisputeWithProof
+capacity,n=10 crash v=50,OFDS,10,50,3,crash,1,2,,33774183,32,33182909,591274,0,0,0,0,4129045,submitView
+capacity,n=10 crash v=50,Dany,10,50,3,crash,1,2,,11916167,11,0,0,0,11508536,206864,200767,4291488,openDisputeWithProof
+capacity,n=10 crash v=100,OFDS,10,100,3,crash,1,2,,65630343,32,64664819,965524,0,0,0,0,8165389,submitView
+capacity,n=10 crash v=100,Dany,10,100,3,crash,1,2,,22045694,11,0,0,0,21513409,206768,325517,8328753,openDisputeWithProof
+capacity,n=10 crash v=150,OFDS,10,150,3,crash,1,2,,97522169,32,96182395,1339774,0,0,0,0,12203845,submitView
+capacity,n=10 crash v=150,Dany,10,150,3,crash,1,2,,32186847,11,0,0,0,31529728,206852,450267,12368192,openDisputeWithProof
+capacity,n=10 crash v=200,OFDS,10,200,3,crash,1,2,,129453554,32,127739530,1714024,0,0,0,0,16244608,submitView
+capacity,n=10 crash v=200,Dany,10,200,3,crash,1,2,,42340100,11,0,0,0,41558339,206744,575017,16409899,openDisputeWithProof
+capacity,n=10 crash v=225,OFDS,10,225,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=225,Dany,10,225,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=250,OFDS,10,250,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=250,Dany,10,250,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=300,OFDS,10,300,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=300,Dany,10,300,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=400,OFDS,10,400,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 crash v=400,Dany,10,400,3,crash,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=10,OFDS,10,10,3,grief,1,2,,8521735,33,8229861,291874,0,0,0,0,901581,submitView
+capacity,n=10 grief v=10,Dany,10,10,3,grief,1,2,,1479114,3,0,0,0,1063330,415784,0,1063330,openDisputeWithProof
+capacity,n=10 grief v=25,OFDS,10,25,3,grief,1,2,,18289285,33,17885136,404149,0,0,0,0,2111757,submitView
+capacity,n=10 grief v=25,Dany,10,25,3,grief,1,2,,2689542,3,0,0,0,2273734,415808,0,2273734,openDisputeWithProof
+capacity,n=10 grief v=50,OFDS,10,50,3,grief,1,2,,34574014,33,33982740,591274,0,0,0,0,4129045,submitView
+capacity,n=10 grief v=50,Dany,10,50,3,grief,1,2,,4707380,3,0,0,0,4291488,415892,0,4291488,openDisputeWithProof
+capacity,n=10 grief v=100,OFDS,10,100,3,grief,1,2,,67175311,33,66209787,965524,0,0,0,0,8165389,submitView
+capacity,n=10 grief v=100,Dany,10,100,3,grief,1,2,,8744561,3,0,0,0,8328753,415808,0,8328753,openDisputeWithProof
+capacity,n=10 grief v=150,OFDS,10,150,3,grief,1,2,,99813337,33,98473563,1339774,0,0,0,0,12203845,submitView
+capacity,n=10 grief v=150,Dany,10,150,3,grief,1,2,,12783988,3,0,0,0,12368192,415796,0,12368192,openDisputeWithProof
+capacity,n=10 grief v=200,OFDS,10,200,3,grief,1,2,,132492247,33,130778223,1714024,0,0,0,0,16244608,submitView
+capacity,n=10 grief v=200,Dany,10,200,3,grief,1,2,,16825695,3,0,0,0,16409899,415796,0,16409899,openDisputeWithProof
+capacity,n=10 grief v=225,OFDS,10,225,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=225,Dany,10,225,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=250,OFDS,10,250,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=250,Dany,10,250,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=300,OFDS,10,300,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=300,Dany,10,300,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=400,OFDS,10,400,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,
+capacity,n=10 grief v=400,Dany,10,400,3,grief,1,2,Transaction ran out of gas,,0,,,,,,,,

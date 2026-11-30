@@ -84,7 +84,7 @@ function writeResults(
 const PARTICIPANT_VALUES = [2, 3, 4, 5, 6, 8, 10, 15, 20];
 
 // --- Sweep 2: gas vs. view size / messages per round (happy path, no disputes) ---
-const VIEW_SIZE_VALUES = [0, 1, 2, 5, 10, 20, 50, 100];
+const VIEW_SIZE_VALUES = [0, 1, 2, 5, 10, 20, 50, 100, 200, 300];
 
 // --- Sweep 3: gas vs. number of rounds (happy path, no disputes) ---
 const NUM_ROUNDS_VALUES = [1, 2, 3, 5, 8, 12, 20];
@@ -139,9 +139,25 @@ function everyNWindows(n: number, total: number, kind: FaultType): DisputeSpec[]
 // the two charts are never shown side by side, so the title/filename carries the distinction.
 const DANY_FREQUENCY_RAMP = ["#f38d68", "#f07548", "#ee5c28", "#e04912", "#c03f10", "#a0340d", "#7f2a0a"];
 
+const OFDS_MATCHED_COLOR = "#174a87";
+
 function buildComparisonConfigs(kind: FaultType): ComparisonConfig[] {
+  // Griefing never changes ODFS's submissions, so the fault-free ODFS run is already the matched
+  // baseline for every grief frequency. A crashed participant, instead, also skips its ODFS
+  // submission in that run, so for crash faults ODFS is re-run under exactly the same fault
+  // schedule as each Dany series (matched comparison, reviewer request).
+  const ofdsMatched: ComparisonConfig[] =
+    kind === "crash"
+      ? [100, 50, 20, 10, 5, 1].map((every) => ({
+          label: every === 1 ? `OFDS (1 crash / window)` : `OFDS (1 crash / ${every} windows)`,
+          protocol: "OFDS" as const,
+          color: OFDS_MATCHED_COLOR,
+          disputes: everyNWindows(every, COMPARISON_ROUNDS, kind),
+        }))
+      : [];
   return [
     { label: "OFDS", protocol: "OFDS", color: PROTOCOL_COLOR.OFDS },
+    ...ofdsMatched,
     { label: "Dany (no disputes)", protocol: "Dany", color: DANY_FREQUENCY_RAMP[0] },
     {
       label: `Dany (1 ${kind} / 100 windows)`,
@@ -244,10 +260,57 @@ async function runComparisonSweep(kind: FaultType, fileBaseName: string): Promis
   console.log(`  wrote eval/results/${fileBaseName}.csv, .json, and .svg (${rows.length} rows)\n`);
 }
 
+// --- Sweep 8: dispute-path capacity. For each view size, a single fault at a non-final run whose
+// predecessor stayed off-chain (run 2 of t=3), so every dispute contribution must carry the
+// predecessor certificate (openDisputeWithProof). Crash: n-1 contributions + resolve; grief: one
+// contribution + prove. The quantity of interest is the largest single transaction (maxTxGas),
+// which must stay below the per-transaction limit of 2^24 gas for the dispute path to execute.
+const CAPACITY_N_VALUES = [5, 10];
+const CAPACITY_VIEW_SIZES = [10, 25, 50, 100, 150, 200, 225, 250, 300, 400];
+
+// --- Sweep 9: per-transaction gas log for a few reference scenarios (n=5, view size 10, t=3).
+const PER_METHOD_SCENARIOS: { label: string; protocol: "OFDS" | "Dany"; disputes?: DisputeSpec[] }[] = [
+  { label: "ODFS, no faults", protocol: "OFDS" },
+  { label: "ODFS, 1 crash at run 2", protocol: "OFDS", disputes: [{ round: 2, kind: "crash", count: 1 }] },
+  { label: "Dany, no disputes", protocol: "Dany" },
+  { label: "Dany, 1 grief at run 2", protocol: "Dany", disputes: [{ round: 2, kind: "grief", count: 1 }] },
+  { label: "Dany, 1 crash at run 2", protocol: "Dany", disputes: [{ round: 2, kind: "crash", count: 1 }] },
+  { label: "Dany, 1 grief at run 1", protocol: "Dany", disputes: [{ round: 1, kind: "grief", count: 1 }] },
+  { label: "Dany, 1 crash at run 1", protocol: "Dany", disputes: [{ round: 1, kind: "crash", count: 1 }] },
+];
+
+async function runPerMethodLog(): Promise<void> {
+  const rows: { scenario: string; protocol: string; round: number; method: string; participantIndex: string; gasUsed: string }[] = [];
+  for (const sc of PER_METHOD_SCENARIOS) {
+    const scenario = buildScenario({ numParticipants: 5, viewSize: 10, numRounds: 3, disputes: sc.disputes });
+    const out = await runProtocol(sc.protocol, scenario);
+    if ("error" in out) {
+      console.log(`  [per-method] ${sc.label}: FAILED ${out.error}`);
+      continue;
+    }
+    for (const e of out.txLog) {
+      rows.push({
+        scenario: sc.label,
+        protocol: sc.protocol,
+        round: e.round,
+        method: e.method,
+        participantIndex: e.participantIndex === null ? "" : String(e.participantIndex),
+        gasUsed: e.gasUsed.toString(),
+      });
+    }
+    console.log(`  [per-method] ${sc.label}: ${out.txLog.length} txs, total ${out.totalGasUsed}`);
+  }
+  fs.mkdirSync(RESULTS_DIR, { recursive: true });
+  fs.writeFileSync(path.join(RESULTS_DIR, "per-method-gas.csv"), toCsv(rows));
+  fs.writeFileSync(path.join(RESULTS_DIR, "per-method-gas.json"), JSON.stringify(rows, null, 2));
+  console.log(`  wrote eval/results/per-method-gas.csv and .json (${rows.length} rows)
+`);
+}
+
 async function main() {
   console.log(`Baseline: ${JSON.stringify(BASELINE)}\n`);
 
-  console.log("Sweep 1/7: gas vs. number of participants");
+  console.log("Sweep 1/9: gas vs. number of participants");
   writeResults(
     "sweep-participants",
     await runSweep(
@@ -260,7 +323,7 @@ async function main() {
     { title: "Total gas used vs. number of participants", xLabel: "Number of participants", xOf: (r) => r.numParticipants }
   );
 
-  console.log("Sweep 2/7: gas vs. view size (messages per round)");
+  console.log("Sweep 2/9: gas vs. view size (messages per round)");
   writeResults(
     "sweep-viewsize",
     await runSweep(
@@ -273,7 +336,7 @@ async function main() {
     { title: "Total gas used vs. view size (messages per round)", xLabel: "Messages per round", xOf: (r) => r.viewSize }
   );
 
-  console.log("Sweep 3/7: gas vs. number of rounds (t)");
+  console.log("Sweep 3/9: gas vs. number of rounds (t)");
   writeResults(
     "sweep-numrounds",
     await runSweep(
@@ -286,7 +349,7 @@ async function main() {
     { title: "Total gas used vs. number of rounds (t)", xLabel: "Number of rounds", xOf: (r) => r.numRounds }
   );
 
-  console.log("Sweep 4/7: gas vs. number of simultaneous disputers (k of n)");
+  console.log("Sweep 4/9: gas vs. number of simultaneous disputers (k of n)");
   const disputerRows: BenchmarkRow[] = [];
   for (const kind of ["crash", "grief"] as const) {
     disputerRows.push(
@@ -313,7 +376,7 @@ async function main() {
     xOf: (r) => r.disputeCount,
   });
 
-  console.log("Sweep 5/7: gas vs. dispute timing (round 1 / middle / final)");
+  console.log("Sweep 5/9: gas vs. dispute timing (round 1 / middle / final)");
   const timingRows: BenchmarkRow[] = [];
   for (const kind of ["crash", "grief"] as const) {
     timingRows.push(
@@ -340,11 +403,35 @@ async function main() {
     xOf: (r) => r.disputeRound,
   });
 
-  console.log("Sweep 6/7: OFDS vs. Dany under different dispute frequencies, griefing (cumulative, t=100)");
+  console.log("Sweep 6/9: OFDS vs. Dany under different dispute frequencies, griefing (cumulative, t=100)");
   await runComparisonSweep("grief", "sweep-comparison-grief");
 
-  console.log("Sweep 7/7: OFDS vs. Dany under different dispute frequencies, crashes (cumulative, t=100)");
+  console.log("Sweep 7/9: OFDS vs. Dany under different dispute frequencies, crashes (cumulative, t=100)");
   await runComparisonSweep("crash", "sweep-comparison-crash");
+
+  console.log("Sweep 8/9: dispute-path capacity (largest single transaction vs. view size)");
+  const capacityRows: BenchmarkRow[] = [];
+  for (const n of CAPACITY_N_VALUES) {
+    for (const kind of ["crash", "grief"] as const) {
+      capacityRows.push(
+        ...(await runSweep(
+          "capacity",
+          CAPACITY_VIEW_SIZES.map((v) => ({
+            label: `n=${n} ${kind} v=${v}`,
+            params: { numParticipants: n, viewSize: v, numRounds: 3, disputes: [{ round: 2, kind, count: 1 }] },
+          }))
+        ))
+      );
+    }
+  }
+  writeResults("sweep-dispute-capacity", capacityRows, {
+    title: "Total gas vs. view size, single dispute at run 2 of 3",
+    xLabel: "Messages per run",
+    xOf: (r) => r.viewSize,
+  });
+
+  console.log("Sweep 9/9: per-transaction gas log");
+  await runPerMethodLog();
 
   console.log("All sweeps complete.");
 }

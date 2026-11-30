@@ -4,52 +4,56 @@
 <g transform="translate(92,64)">
 <line x1="0" y1="360" x2="752" y2="360" stroke="#e1e0d9" stroke-width="1"/>
 <text x="-10" y="364" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">0</text>
-<line x1="0" y1="270" x2="752" y2="270" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="274" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">20M</text>
-<line x1="0" y1="180" x2="752" y2="180" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="184" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">40M</text>
-<line x1="0" y1="90" x2="752" y2="90" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="94" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">60M</text>
+<line x1="0" y1="240" x2="752" y2="240" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="244" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">50M</text>
+<line x1="0" y1="120" x2="752" y2="120" stroke="#e1e0d9" stroke-width="1"/>
+<text x="-10" y="124" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">100M</text>
 <line x1="0" y1="0" x2="752" y2="0" stroke="#e1e0d9" stroke-width="1"/>
-<text x="-10" y="4" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">80M</text>
+<text x="-10" y="4" text-anchor="end" font-size="12" fill="#898781" font-variant-numeric="tabular-nums">150M</text>
 <line x1="0" y1="360" x2="752" y2="360" stroke="#c3c2b7" stroke-width="1"/>
 <line x1="0" y1="360" x2="0" y2="365" stroke="#c3c2b7" stroke-width="1"/>
 <text x="0" y="380" text-anchor="middle" font-size="12" fill="#898781">0</text>
-<line x1="7.5200000000000005" y1="360" x2="7.5200000000000005" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<line x1="15.040000000000001" y1="360" x2="15.040000000000001" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<line x1="37.6" y1="360" x2="37.6" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<text x="37.6" y="380" text-anchor="middle" font-size="12" fill="#898781">5</text>
-<line x1="75.2" y1="360" x2="75.2" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<text x="75.2" y="380" text-anchor="middle" font-size="12" fill="#898781">10</text>
-<line x1="150.4" y1="360" x2="150.4" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<text x="150.4" y="380" text-anchor="middle" font-size="12" fill="#898781">20</text>
-<line x1="376" y1="360" x2="376" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<text x="376" y="380" text-anchor="middle" font-size="12" fill="#898781">50</text>
+<line x1="2.506666666666667" y1="360" x2="2.506666666666667" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="5.013333333333334" y1="360" x2="5.013333333333334" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="12.533333333333333" y1="360" x2="12.533333333333333" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="25.066666666666666" y1="360" x2="25.066666666666666" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="50.13333333333333" y1="360" x2="50.13333333333333" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="50.13333333333333" y="380" text-anchor="middle" font-size="12" fill="#898781">20</text>
+<line x1="125.33333333333333" y1="360" x2="125.33333333333333" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="125.33333333333333" y="380" text-anchor="middle" font-size="12" fill="#898781">50</text>
+<line x1="250.66666666666666" y1="360" x2="250.66666666666666" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="250.66666666666666" y="380" text-anchor="middle" font-size="12" fill="#898781">100</text>
+<line x1="501.3333333333333" y1="360" x2="501.3333333333333" y2="365" stroke="#c3c2b7" stroke-width="1"/>
+<text x="501.3333333333333" y="380" text-anchor="middle" font-size="12" fill="#898781">200</text>
 <line x1="752" y1="360" x2="752" y2="365" stroke="#c3c2b7" stroke-width="1"/>
-<text x="752" y="380" text-anchor="middle" font-size="12" fill="#898781">100</text>
+<text x="752" y="380" text-anchor="middle" font-size="12" fill="#898781">300</text>
 <text x="376" y="412" text-anchor="middle" font-size="13" fill="#52514e">Messages per round</text>
 <text x="-180" y="-68" transform="rotate(-90)" text-anchor="middle" font-size="13" fill="#52514e">Total gas used</text>
-<path d="M 0 358.809876 L 7.5200000000000005 347.112153 L 15.040000000000001 341.6036175 L 37.6 325.07455500000003 L 75.2 297.5197815 L 150.4 242.398755 L 376 76.93363799999997" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="0" cy="358.809876" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="7.5200000000000005" cy="347.112153" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="15.040000000000001" cy="341.6036175" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="37.6" cy="325.07455500000003" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="75.2" cy="297.5197815" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="150.4" cy="242.398755" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="376" cy="76.93363799999997" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<path d="M 0 359.3634672 L 2.506666666666667 354.4387224 L 5.013333333333334 352.9060296 L 12.533333333333333 348.3073344 L 25.066666666666666 340.6395864 L 50.13333333333333 325.3046088 L 125.33333333333333 279.28503839999996 L 250.66666666666666 202.52810159999999 L 501.3333333333333 48.8083656" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="359.3634672" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="2.506666666666667" cy="354.4387224" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="5.013333333333334" cy="352.9060296" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="12.533333333333333" cy="348.3073344" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="25.066666666666666" cy="340.6395864" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="50.13333333333333" cy="325.3046088" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="125.33333333333333" cy="279.28503839999996" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="250.66666666666666" cy="202.52810159999999" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.3333333333333" cy="48.8083656" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
 <line x1="752" y1="0" x2="752" y2="360" stroke="#898781" stroke-width="1" stroke-dasharray="2,3"/>
 <text x="748" y="16" text-anchor="end" font-size="10" fill="#898781">gas limit exceeded</text>
-<path d="M 0 359.455266 L 7.5200000000000005 359.276112 L 15.040000000000001 359.27622 L 37.6 359.276166 L 75.2 359.276112 L 150.4 359.276058 L 376 359.276058 L 752 359.276328" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="0" cy="359.455266" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="7.5200000000000005" cy="359.276112" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="15.040000000000001" cy="359.27622" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="37.6" cy="359.276166" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="75.2" cy="359.276112" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="150.4" cy="359.276058" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="376" cy="359.276058" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="752" cy="359.276328" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<circle cx="382" cy="65.93363799999997" r="3" fill="#2a78d6"/><text x="392" y="68.93363799999997" text-anchor="start" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">63M</text>
-<circle cx="746" cy="348.276328" r="3" fill="#eb6834"/><text x="736" y="351.276328" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">161K</text>
+<path d="M 0 359.7135816 L 2.506666666666667 359.6657928 L 5.013333333333334 359.6658216 L 12.533333333333333 359.665764 L 25.066666666666666 359.6657928 L 50.13333333333333 359.6657352 L 125.33333333333333 359.665764 L 250.66666666666666 359.6658792 L 501.3333333333333 359.6657928 L 752 359.6657064" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="359.7135816" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="2.506666666666667" cy="359.6657928" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="5.013333333333334" cy="359.6658216" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="12.533333333333333" cy="359.665764" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="25.066666666666666" cy="359.6657928" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="50.13333333333333" cy="359.6657352" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="125.33333333333333" cy="359.665764" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="250.66666666666666" cy="359.6658792" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="501.3333333333333" cy="359.6657928" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="752" cy="359.6657064" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="507.3333333333333" cy="37.8083656" r="3" fill="#2a78d6"/><text x="517.3333333333333" y="40.8083656" text-anchor="start" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">130M</text>
+<circle cx="746" cy="348.6657064" r="3" fill="#eb6834"/><text x="736" y="351.6657064" text-anchor="end" font-size="11" fill="#52514e" font-variant-numeric="tabular-nums">139K</text>
 </g>
 <line x1="92" y1="496" x2="114" y2="496" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
 <text x="120" y="500" font-size="12" fill="#52514e">OFDS</text>

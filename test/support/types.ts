@@ -1,7 +1,8 @@
 export interface SensorMessageStruct {
   sensor: string;
-  value: bigint;
+  sequence: bigint;
   timestamp: bigint;
+  value: bigint;
   signature: string;
 }
 

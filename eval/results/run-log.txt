@@ -1,0 +1,182 @@
+Baseline: {"numParticipants":4,"viewSize":5,"numRounds":5}
+
+Sweep 1/9: gas vs. number of participants
+  [participants] 2 ... done (888ms)
+  [participants] 3 ... done (218ms)
+  [participants] 4 ... done (262ms)
+  [participants] 5 ... done (233ms)
+  [participants] 6 ... done (244ms)
+  [participants] 8 ... done (299ms)
+  [participants] 10 ... done (1199ms)
+  [participants] 15 ... done (1641ms)
+  [participants] 20 ... done (1741ms)
+  wrote eval/results/sweep-participants.csv, .json, and .svg (18 rows)
+
+Sweep 2/9: gas vs. view size (messages per round)
+  [viewsize] 0 ... done (490ms)
+  [viewsize] 1 ... done (611ms)
+  [viewsize] 2 ... done (694ms)
+  [viewsize] 5 ... done (859ms)
+  [viewsize] 10 ... done (1199ms)
+  [viewsize] 20 ... done (1723ms)
+  [viewsize] 50 ... done (3520ms)
+  [viewsize] 100 ... done (6541ms)
+  [viewsize] 200 ... done (12462ms)
+  [viewsize] 300 ... done with 1 failure(s) (6733ms)
+      OFDS: Transaction ran out of gas
+  wrote eval/results/sweep-viewsize.csv, .json, and .svg (20 rows)
+
+Sweep 3/9: gas vs. number of rounds (t)
+  [numrounds] 1 ... done (439ms)
+  [numrounds] 2 ... done (520ms)
+  [numrounds] 3 ... done (620ms)
+  [numrounds] 5 ... done (670ms)
+  [numrounds] 8 ... done (865ms)
+  [numrounds] 12 ... done (999ms)
+  [numrounds] 20 ... done (1908ms)
+  wrote eval/results/sweep-numrounds.csv, .json, and .svg (14 rows)
+
+Sweep 4/9: gas vs. number of simultaneous disputers (k of n)
+  [disputers] crash k=1 ... done (1324ms)
+  [disputers] crash k=2 ... done (1383ms)
+  [disputers] crash k=3 ... done (1508ms)
+  [disputers] crash k=4 ... done (1415ms)
+  [disputers] crash k=5 ... done (1378ms)
+  [disputers] crash k=6 ... done (1319ms)
+  [disputers] crash k=7 ... done (1179ms)
+  [disputers] crash k=8 ... done (939ms)
+  [disputers] crash k=9 ... done (1040ms)
+  [disputers] grief k=1 ... done (1268ms)
+  [disputers] grief k=2 ... done (1349ms)
+  [disputers] grief k=3 ... done (1352ms)
+  [disputers] grief k=4 ... done (1333ms)
+  [disputers] grief k=5 ... done (1413ms)
+  [disputers] grief k=6 ... done (997ms)
+  [disputers] grief k=7 ... done (1393ms)
+  [disputers] grief k=8 ... done (1489ms)
+  [disputers] grief k=9 ... done (1514ms)
+  wrote eval/results/sweep-disputers-count.csv, .json, and .svg (36 rows)
+
+Sweep 5/9: gas vs. dispute timing (round 1 / middle / final)
+  [timing] crash @ round 1 (first) ... done (1007ms)
+  [timing] crash @ round 3 (middle) ... done (1102ms)
+  [timing] crash @ round 5 (final, t) ... done (1047ms)
+  [timing] grief @ round 1 (first) ... done (1058ms)
+  [timing] grief @ round 3 (middle) ... done (991ms)
+  [timing] grief @ round 5 (final, t) ... done (1016ms)
+  wrote eval/results/sweep-dispute-timing.csv, .json, and .svg (12 rows)
+
+Sweep 6/9: OFDS vs. Dany under different dispute frequencies, griefing (cumulative, t=100)
+  [comparison-grief] OFDS ... done (12189ms), final cumulative gas: 181932737
+  [comparison-grief] Dany (no disputes) ... done (4847ms), final cumulative gas: 150460
+  [comparison-grief] Dany (1 grief / 100 windows) ... done (4176ms), final cumulative gas: 1157485
+  [comparison-grief] Dany (1 grief / 50 windows) ... done (1343ms), final cumulative gas: 2317134
+  [comparison-grief] Dany (1 grief / 20 windows) ... done (3494ms), final cumulative gas: 5796453
+  [comparison-grief] Dany (1 grief / 10 windows) ... done (5540ms), final cumulative gas: 11594962
+  [comparison-grief] Dany (1 grief / 5 windows) ... done (5972ms), final cumulative gas: 23192232
+  [comparison-grief] Dany (1 grief / window) ... done (9106ms), final cumulative gas: 110365408
+  wrote eval/results/sweep-comparison-grief.csv, .json, and .svg (800 rows)
+
+Sweep 7/9: OFDS vs. Dany under different dispute frequencies, crashes (cumulative, t=100)
+  [comparison-crash] OFDS ... done (12804ms), final cumulative gas: 181932737
+  [comparison-crash] OFDS (1 crash / 100 windows) ... done (12997ms), final cumulative gas: 181728019
+  [comparison-crash] OFDS (1 crash / 50 windows) ... done (11636ms), final cumulative gas: 181523277
+  [comparison-crash] OFDS (1 crash / 20 windows) ... done (12085ms), final cumulative gas: 180909063
+  [comparison-crash] OFDS (1 crash / 10 windows) ... done (11399ms), final cumulative gas: 179885413
+  [comparison-crash] OFDS (1 crash / 5 windows) ... done (11623ms), final cumulative gas: 177838257
+  [comparison-crash] OFDS (1 crash / window) ... done (10864ms), final cumulative gas: 161460205
+  [comparison-crash] Dany (no disputes) ... done (5053ms), final cumulative gas: 150460
+  [comparison-crash] Dany (1 crash / 100 windows) ... done (5569ms), final cumulative gas: 1857977
+  [comparison-crash] Dany (1 crash / 50 windows) ... done (5366ms), final cumulative gas: 3715906
+  [comparison-crash] Dany (1 crash / 20 windows) ... done (5605ms), final cumulative gas: 9290365
+  [comparison-crash] Dany (1 crash / 10 windows) ... done (6264ms), final cumulative gas: 18580394
+  [comparison-crash] Dany (1 crash / 5 windows) ... done (6483ms), final cumulative gas: 37160788
+  [comparison-crash] Dany (1 crash / window) ... done (10517ms), final cumulative gas: 163449908
+  wrote eval/results/sweep-comparison-crash.csv, .json, and .svg (1400 rows)
+
+Sweep 8/9: dispute-path capacity (largest single transaction vs. view size)
+  [capacity] n=5 crash v=10 ... done (921ms)
+  [capacity] n=5 crash v=25 ... done (1540ms)
+  [capacity] n=5 crash v=50 ... done (2842ms)
+  [capacity] n=5 crash v=100 ... done (5299ms)
+  [capacity] n=5 crash v=150 ... done (6701ms)
+  [capacity] n=5 crash v=200 ... done (8316ms)
+  [capacity] n=5 crash v=225 ... done with 2 failure(s) (3220ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 crash v=250 ... done with 2 failure(s) (3738ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 crash v=300 ... done with 2 failure(s) (3896ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 crash v=400 ... done with 2 failure(s) (947ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 grief v=10 ... done (254ms)
+  [capacity] n=5 grief v=25 ... done (421ms)
+  [capacity] n=5 grief v=50 ... done (1377ms)
+  [capacity] n=5 grief v=100 ... done (4706ms)
+  [capacity] n=5 grief v=150 ... done (6547ms)
+  [capacity] n=5 grief v=200 ... done (8043ms)
+  [capacity] n=5 grief v=225 ... done with 2 failure(s) (3708ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 grief v=250 ... done with 2 failure(s) (3852ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 grief v=300 ... done with 2 failure(s) (4558ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=5 grief v=400 ... done with 2 failure(s) (1705ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 crash v=10 ... done (1482ms)
+  [capacity] n=10 crash v=25 ... done (2376ms)
+  [capacity] n=10 crash v=50 ... done (4215ms)
+  [capacity] n=10 crash v=100 ... done (7740ms)
+  [capacity] n=10 crash v=150 ... done (10995ms)
+  [capacity] n=10 crash v=200 ... done (15194ms)
+  [capacity] n=10 crash v=225 ... done with 2 failure(s) (4293ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 crash v=250 ... done with 2 failure(s) (4932ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 crash v=300 ... done with 2 failure(s) (5608ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 crash v=400 ... done with 2 failure(s) (1594ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 grief v=10 ... done (1256ms)
+  [capacity] n=10 grief v=25 ... done (1956ms)
+  [capacity] n=10 grief v=50 ... done (3561ms)
+  [capacity] n=10 grief v=100 ... done (6735ms)
+  [capacity] n=10 grief v=150 ... done (9577ms)
+  [capacity] n=10 grief v=200 ... done (12671ms)
+  [capacity] n=10 grief v=225 ... done with 2 failure(s) (3970ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 grief v=250 ... done with 2 failure(s) (4299ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 grief v=300 ... done with 2 failure(s) (5301ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  [capacity] n=10 grief v=400 ... done with 2 failure(s) (1409ms)
+      OFDS: Transaction ran out of gas
+      Dany: Transaction ran out of gas
+  wrote eval/results/sweep-dispute-capacity.csv, .json, and .svg (80 rows)
+
+Sweep 9/9: per-transaction gas log
+  [per-method] ODFS, no faults: 18 txs, total 5452225
+  [per-method] ODFS, 1 crash at run 2: 17 txs, total 5247591
+  [per-method] Dany, no disputes: 1 txs, total 150508
+  [per-method] Dany, 1 grief at run 2: 3 txs, total 1310097
+  [per-method] Dany, 1 crash at run 2: 6 txs, total 2008197
+  [per-method] Dany, 1 grief at run 1: 3 txs, total 1229943
+  [per-method] Dany, 1 crash at run 1: 6 txs, total 1747068
+  wrote eval/results/per-method-gas.csv and .json (54 rows)
+
+All sweeps complete.

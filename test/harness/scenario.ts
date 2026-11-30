@@ -30,6 +30,14 @@ export interface Scenario {
   rounds: RoundSpec[]; // rounds[k] describes round k+1; t = rounds.length
 }
 
+/**
+ * Device-local sequence number of the k-th reading of run i. Unique per (device, run, position),
+ * so repeated measurements with equal payloads remain distinct messages.
+ */
+export function readingSequence(i: number, k: number): bigint {
+  return BigInt(i) * 1_000_000n + BigInt(k);
+}
+
 export function isVisible(round: RoundSpec, participantIndex: number, sensorIndex: number): boolean {
   return round.visibility ? round.visibility(participantIndex, sensorIndex) : true;
 }

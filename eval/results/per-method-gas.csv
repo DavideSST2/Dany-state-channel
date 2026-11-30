@@ -1,0 +1,55 @@
+scenario,protocol,round,method,participantIndex,gasUsed
+"ODFS, no faults",OFDS,1,submitView,0,901581
+"ODFS, no faults",OFDS,1,submitView,1,204634
+"ODFS, no faults",OFDS,1,submitView,2,204634
+"ODFS, no faults",OFDS,1,submitView,3,204634
+"ODFS, no faults",OFDS,1,submitView,4,204634
+"ODFS, no faults",OFDS,1,finalize,,94276
+"ODFS, no faults",OFDS,2,submitView,0,901581
+"ODFS, no faults",OFDS,2,submitView,1,204634
+"ODFS, no faults",OFDS,2,submitView,2,204634
+"ODFS, no faults",OFDS,2,submitView,3,204634
+"ODFS, no faults",OFDS,2,submitView,4,204634
+"ODFS, no faults",OFDS,2,finalize,,98799
+"ODFS, no faults",OFDS,3,submitView,0,901581
+"ODFS, no faults",OFDS,3,submitView,1,204634
+"ODFS, no faults",OFDS,3,submitView,2,204634
+"ODFS, no faults",OFDS,3,submitView,3,204634
+"ODFS, no faults",OFDS,3,submitView,4,204634
+"ODFS, no faults",OFDS,3,finalize,,98799
+"ODFS, 1 crash at run 2",OFDS,1,submitView,0,901581
+"ODFS, 1 crash at run 2",OFDS,1,submitView,1,204634
+"ODFS, 1 crash at run 2",OFDS,1,submitView,2,204634
+"ODFS, 1 crash at run 2",OFDS,1,submitView,3,204634
+"ODFS, 1 crash at run 2",OFDS,1,submitView,4,204634
+"ODFS, 1 crash at run 2",OFDS,1,finalize,,94276
+"ODFS, 1 crash at run 2",OFDS,2,submitView,1,901581
+"ODFS, 1 crash at run 2",OFDS,2,submitView,2,204634
+"ODFS, 1 crash at run 2",OFDS,2,submitView,3,204634
+"ODFS, 1 crash at run 2",OFDS,2,submitView,4,204634
+"ODFS, 1 crash at run 2",OFDS,2,finalize,,98799
+"ODFS, 1 crash at run 2",OFDS,3,submitView,0,901581
+"ODFS, 1 crash at run 2",OFDS,3,submitView,1,204634
+"ODFS, 1 crash at run 2",OFDS,3,submitView,2,204634
+"ODFS, 1 crash at run 2",OFDS,3,submitView,3,204634
+"ODFS, 1 crash at run 2",OFDS,3,submitView,4,204634
+"ODFS, 1 crash at run 2",OFDS,3,finalize,,98799
+"Dany, no disputes",Dany,3,prove,0,150508
+"Dany, 1 grief at run 2",Dany,2,openDisputeWithProof,0,1006953
+"Dany, 1 grief at run 2",Dany,2,prove,1,152636
+"Dany, 1 grief at run 2",Dany,3,prove,0,150508
+"Dany, 1 crash at run 2",Dany,2,openDisputeWithProof,1,1006953
+"Dany, 1 crash at run 2",Dany,2,openDisputeWithProof,2,249923
+"Dany, 1 crash at run 2",Dany,2,openDisputeWithProof,3,249923
+"Dany, 1 crash at run 2",Dany,2,openDisputeWithProof,4,249923
+"Dany, 1 crash at run 2",Dany,2,resolve,1,100967
+"Dany, 1 crash at run 2",Dany,3,prove,0,150508
+"Dany, 1 grief at run 1",Dany,1,openDispute,0,926739
+"Dany, 1 grief at run 1",Dany,1,prove,1,152696
+"Dany, 1 grief at run 1",Dany,3,prove,0,150508
+"Dany, 1 crash at run 1",Dany,1,openDispute,1,926739
+"Dany, 1 crash at run 1",Dany,1,openDispute,2,189618
+"Dany, 1 crash at run 1",Dany,1,openDispute,3,189618
+"Dany, 1 crash at run 1",Dany,1,openDispute,4,189618
+"Dany, 1 crash at run 1",Dany,1,resolve,1,100967
+"Dany, 1 crash at run 1",Dany,3,prove,0,150508
