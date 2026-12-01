@@ -1,0 +1,9 @@
+protocol,numParticipants,faultKind,maxViewSize,firstFailingViewSize,largestTxGasAtMax,largestTxMethod
+Dany,5,crash,205,206,16757045,openDisputeWithProof
+Dany,5,grief,205,206,16757045,openDisputeWithProof
+Dany,10,crash,204,205,16733375,openDisputeWithProof
+Dany,10,grief,204,205,16733375,openDisputeWithProof
+OFDS,5,crash,206,207,16729627,submitView
+OFDS,5,grief,206,207,16729627,submitView
+OFDS,10,crash,206,207,16729627,submitView
+OFDS,10,grief,206,207,16729627,submitView
